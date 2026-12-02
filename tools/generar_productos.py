@@ -2,7 +2,7 @@
 Uso (desde la carpeta del sitio): python3 tools/generar_productos.py
 Vuelve a correrlo cada vez que agregues o cambies productos en index.html.
 """
-import json, os, re, sys
+import datetime, json, os, re, sys
 sys.path.insert(0, os.path.dirname(__file__))
 from generar_paginas import HEADER, FOOTER, WA_FLOAT, FONTS, SITE, wa
 from generar_marcas import productos, MARCAS, slug_prod, url_prod, valor, ld_producto
@@ -64,11 +64,21 @@ def pagina(p):
     fotos = fotos_de(p) or ["img/logo-negro.png"]
     marca = PAG_MARCA.get(p["marca"])
 
-    title = f"{largo} en Medellín" + (f" · {precio}" if precio else "") + " | Veloce"
-    desc = (p.get("resumen") or "").rstrip(".") + "."
-    desc += f" {precio} en Veloce, El Poblado, Medellín." if precio else " Cotízala en Veloce, El Poblado, Medellín."
-    if p.get("fit"): desc += " Incluye bike fit Retül gratis."
-    desc += " Envío a toda Colombia."
+    # Título de máximo 60 caracteres: Google corta lo que pasa de ahí. Se prueba de la versión más completa a la más corta.
+    pr = f" · {precio}" if precio else ""
+    title = next((t for t in (f"{largo} en Medellín{pr} | Veloce", f"{largo}{pr} | Veloce", f"{nombre} en Medellín{pr} | Veloce",
+                              f"{nombre}{pr} | Veloce", f"{largo} | Veloce", f"{nombre} | Veloce") if len(t) <= 60), f"{nombre} | Veloce")
+    # Descripción de máximo 160 caracteres: primero el resumen y el precio; lo demás entra solo si cabe.
+    desc = (p.get("resumen") or "").rstrip(".")
+    if not desc.endswith(("!", "?")): desc += "."
+    cola = f" {precio} en Veloce, El Poblado, Medellín." if precio else " Cotízala en Veloce, El Poblado, Medellín."
+    if len(desc + cola) > 160:
+        cola = f" {precio} en Veloce, Medellín." if precio else " Cotízala en Veloce, Medellín."
+    if len(desc + cola) > 160:
+        desc = desc[:159 - len(cola)].rsplit(" ", 1)[0].rstrip(",;:. ") + "."
+    desc += cola
+    for extra in ([" Incluye bike fit Retül gratis."] if p.get("fit") else []) + [" Envío a toda Colombia."]:
+        if len(desc + extra) <= 160: desc += extra
 
     msg = p.get("wa") or (f"Hola Veloce, me interesa {articulo(p)} {nombre} ({precio})".replace("  ", " ") if precio
                           else f"Hola Veloce, quiero cotizar {articulo(p)} {nombre}. ¿Qué configuraciones tienen?".replace("  ", " "))
@@ -88,7 +98,8 @@ def pagina(p):
     # ----- bloques -----
     crumbs = '<a href="/">Inicio</a> / ' + (f'<a href="/{marca["slug"]}">{marca["miga"]}</a> / ' if marca
              else '<a href="/#productos">Productos</a> / ') + p["nombre"]
-    thumbs = "".join(f'<img src="/{f}" data-f="/{f}" class="{"" if k else "on"}" alt="{nombre}, foto {k+1}" loading="lazy">'
+    color_alt = f' color {p["variantes"][0]["color"].lower()}' if p.get("variantes") else ""
+    thumbs = "".join(f'<img src="/{f}" data-f="/{f}" class="{"" if k else "on"}" alt="{largo}{color_alt}, foto {k+1}" loading="lazy">'
                      for k, f in enumerate(p["variantes"][0]["fotos"] if p.get("variantes") else fotos))
     colores = ""
     if p.get("variantes"):
@@ -166,7 +177,7 @@ def pagina(p):
       <div class="m-gal"><img id="m-main" src="/{fotos[0]}" alt="{largo} en Veloce, Medellín">{ref}<div class="m-thumbs">{thumbs}</div></div>
       <div class="m-info">
         <div class="prod-brand">{p["marca"]} · {p["cat"]}</div>
-        <h1 class="display">{p["nombre"]}</h1>
+        <h1 class="display">{nombre}</h1>
         <div class="prod-price {'' if precio else 'consultar'}"{bf_attr(p)}>{precio_html}</div>{FITBOX if p.get("fit") else ""}
         <p>{p.get("desc") or p.get("resumen", "")}</p>
         {colores}{tallas}{guia_html(p)}
@@ -211,7 +222,7 @@ def pagina(p):
   document.querySelectorAll('.pp .sw').forEach(function(b){{b.onclick=function(){{ vk=+b.dataset.k; var f=P.variantes[vk].fotos;
     document.querySelectorAll('.pp .sw').forEach(function(x){{x.classList.toggle('on',x===b)}});
     document.getElementById('pp-color').textContent=P.variantes[vk].color; main.src=f[0];
-    box.innerHTML=f.map(function(x,j){{return '<img src="'+x+'" data-f="'+x+'" class="'+(j?'':'on')+'" alt="">'}}).join(''); thumbs(); updWA(); }}}});
+    box.innerHTML=f.map(function(x,j){{return '<img src="'+x+'" data-f="'+x+'" class="'+(j?'':'on')+'" alt="'+P.nombre+' color '+P.variantes[vk].color.toLowerCase()+', foto '+(j+1)+'">'}}).join(''); thumbs(); updWA(); }}}});
   document.querySelectorAll('.pp .t-btn').forEach(function(b){{b.onclick=function(){{ talla=b.dataset.t; document.querySelectorAll('.pp .t-btn').forEach(function(x){{x.classList.toggle('on',x===b)}}); updWA(); }}}});
   thumbs();
   document.querySelectorAll('#menu a').forEach(function(a){{a.addEventListener('click',function(){{document.getElementById('menu').classList.remove('open')}})}});
@@ -229,7 +240,8 @@ def sitemap():
               ("centro-de-entrenamiento-ciclismo-medellin", "monthly", "0.7")]
     fijas += [(url_prod(p).lstrip("/"), "weekly", "0.8") for p in productos]
     fijas += [("envios-y-devoluciones", "yearly", "0.4"), ("como-comprar", "yearly", "0.4"), ("terminos", "yearly", "0.4"), ("privacidad", "yearly", "0.4")]
-    filas = "\n".join(f"  <url><loc>{SITE}/{s}</loc><changefreq>{c}</changefreq><priority>{pr}</priority></url>" for s, c, pr in fijas)
+    hoy = datetime.date.today().isoformat()  # fecha de la última generación del sitio
+    filas = "\n".join(f"  <url><loc>{SITE}/{s}</loc><lastmod>{hoy}</lastmod><changefreq>{c}</changefreq><priority>{pr}</priority></url>" for s, c, pr in fijas)
     open("sitemap.xml", "w", encoding="utf-8").write(
         f'<?xml version="1.0" encoding="UTF-8"?>\n<urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9">\n{filas}\n</urlset>\n')
     return len(fijas)

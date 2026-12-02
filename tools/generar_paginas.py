@@ -165,8 +165,7 @@ bf_faq = [
     ("¿Conviene hacer el bike fit antes de comprar bici?", "Sí. Es la mejor forma de acertar con la talla y el modelo. Escríbenos y te asesoramos."),
     ("¿El bike fit viene incluido si compro mi bici en Veloce?", "En algunas bicicletas sí: las que lo incluyen lo indican en su ficha del catálogo."),
 ]
-bf_lat = f"""      <div class="bf-solo bf-fit bf-fit-lat"><b>Black Friday · 30% de descuento</b><span><s>$440.000</s> <strong>$308.000</strong> pagando en efectivo o transferencia del 27 al 30 de noviembre. Agenda tu sesión para cualquier día de diciembre.</span></div>
-      <h3>Agenda tu bike fit</h3>
+bf_lat = f"""      <h3>Agenda tu bike fit</h3>
       <p>Sistema Retül con captura 3D.</p>
       <p><b>Para cualquier ciclista y cualquier bicicleta.</b></p>
 {DIR}
@@ -263,21 +262,21 @@ c_lat = f"""      <h3>Reserva tu clase</h3>
 paginas = [
     ("bike-fit-retul-medellin",
      "Veloce | Bike fit en Medellín · Retül 3D en El Poblado",
-     "Bike fit Retül con captura 3D en El Poblado, Medellín, para cualquier ciclista y cualquier bicicleta: ruta, MTB, gravel o eléctrica. Más comodidad, menos lesiones y más potencia.",
+     "Bike fit Retül con captura 3D en El Poblado, Medellín, para cualquier ciclista y bicicleta: ruta, MTB, gravel o eléctrica. Más comodidad y menos lesiones.",
      "Bike fit Retül", "Bike fit Retül<br>en Medellín.",
      "Ajustamos tu bicicleta a tu cuerpo con captura de movimiento 3D. Para cualquier ciclista y cualquier bici, la hayas comprado donde sea.",
      "Agendar bike fit", "Hola Veloce, quiero agendar un bike fit Retül",
      bf_cuerpo, bf_faq, bf_lat, "Bike fit Retül", "img/retul-fit.jpg", "Bike fit Retül con captura de movimiento 3D en Veloce, Medellín"),
     ("taller-de-bicicletas-medellin",
-     "Taller de bicicletas en Medellín (El Poblado) · Mantenimiento y arreglo | Veloce",
+     "Taller de bicicletas en Medellín · El Poblado | Veloce",
      "Taller de bicicletas en El Poblado, Medellín. Mantenimiento, arreglo y alistada de ruta, MTB y eléctricas: frenos, suspensiones, Di2 y AXS. Agenda por WhatsApp.",
      "Taller de bicicletas", "Taller de bicicletas<br>en Medellín.",
      "Mantenimiento, arreglo y alistada para bicicletas de ruta, MTB y eléctricas en El Poblado. Suspensiones, frenos de disco, tubeless, armado, potenciómetros y grupos electrónicos Di2, AXS y Campagnolo.",
      "Agendar taller", "Hola Veloce, quiero agendar mi bici en el taller",
      t_cuerpo, t_faq, t_lat, "Taller de bicicletas", "img/taller.jpg", "Mecánicos trabajando en el taller de bicicletas de Veloce en Medellín"),
     ("centro-de-entrenamiento-ciclismo-medellin",
-     "Veloce | Ciclismo indoor en Medellín · Centro de entrenamiento por potencia",
-     "Clases de ciclismo indoor por potencia en simulador inteligente, en El Poblado, Medellín. Lunes a viernes desde las 5:00 AM. Planes con seguimiento en TrainingPeaks.",
+     "Ciclismo indoor en Medellín · Entrena por potencia | Veloce",
+     "Clases de ciclismo indoor por potencia en simulador inteligente, en El Poblado, Medellín. Lunes a viernes desde las 5:00 AM. Seguimiento en TrainingPeaks.",
      "Centro de entrenamiento", "Centro de<br>entrenamiento.",
      "Clases de ciclismo indoor de una hora en simulador inteligente, entrenando por potencia. Lunes a viernes desde las 5:00 AM en El Poblado, Medellín.",
      "Reservar clase", "Hola Veloce, quiero reservar una clase en el centro de entrenamiento",

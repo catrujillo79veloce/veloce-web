@@ -53,10 +53,10 @@
   <div class="wrap">
     <div class="pp-crumbs"><a href="/">Inicio</a> / <a href="/colnago-medellin">Colnago</a> / V5Rs</div>
     <div class="pp-grid">
-      <div class="m-gal"><img id="m-main" src="/img/productos/v5rs-1.jpg" alt="Bicicleta de ruta Colnago V5Rs en Veloce, Medellín"><div class="m-thumbs"><img src="/img/productos/v5rs-1.jpg" data-f="/img/productos/v5rs-1.jpg" class="on" alt="Colnago V5Rs, foto 1" loading="lazy"><img src="/img/productos/v5rs-2.jpg" data-f="/img/productos/v5rs-2.jpg" class="" alt="Colnago V5Rs, foto 2" loading="lazy"><img src="/img/productos/v5rs-4.jpg" data-f="/img/productos/v5rs-4.jpg" class="" alt="Colnago V5Rs, foto 3" loading="lazy"><img src="/img/productos/v5rs-3.jpg" data-f="/img/productos/v5rs-3.jpg" class="" alt="Colnago V5Rs, foto 4" loading="lazy"></div></div>
+      <div class="m-gal"><img id="m-main" src="/img/productos/v5rs-1.jpg" alt="Bicicleta de ruta Colnago V5Rs en Veloce, Medellín"><div class="m-thumbs"><img src="/img/productos/v5rs-1.jpg" data-f="/img/productos/v5rs-1.jpg" class="on" alt="Bicicleta de ruta Colnago V5Rs, foto 1" loading="lazy"><img src="/img/productos/v5rs-2.jpg" data-f="/img/productos/v5rs-2.jpg" class="" alt="Bicicleta de ruta Colnago V5Rs, foto 2" loading="lazy"><img src="/img/productos/v5rs-4.jpg" data-f="/img/productos/v5rs-4.jpg" class="" alt="Bicicleta de ruta Colnago V5Rs, foto 3" loading="lazy"><img src="/img/productos/v5rs-3.jpg" data-f="/img/productos/v5rs-3.jpg" class="" alt="Bicicleta de ruta Colnago V5Rs, foto 4" loading="lazy"></div></div>
       <div class="m-info">
         <div class="prod-brand">Colnago · Ruta</div>
-        <h1 class="display">V5Rs</h1>
+        <h1 class="display">Colnago V5Rs</h1>
         <div class="prod-price consultar">Precio según configuración</div><a class="fit-incl" href="/bike-fit-retul-medellin"><b>Bike fit Retül GRATIS con esta bicicleta</b><span>Te la entregamos ajustada a tu cuerpo con medición 3D. Ver cómo funciona</span></a>
         <p>La V5Rs es la nueva generación de la serie V de Colnago y la bicicleta con la que Tadej Pogačar y el UAE Team Emirates corren el WorldTour. Es una todoterreno de competencia: liviana para la montaña, rápida en el llano y precisa en los descensos. Con nuevas técnicas de laminación del carbono, Colnago logró su cuadro más liviano hasta hoy, y además más aerodinámico que su antecesora, la V4Rs.</p>
         
@@ -136,7 +136,7 @@
   document.querySelectorAll('.pp .sw').forEach(function(b){b.onclick=function(){ vk=+b.dataset.k; var f=P.variantes[vk].fotos;
     document.querySelectorAll('.pp .sw').forEach(function(x){x.classList.toggle('on',x===b)});
     document.getElementById('pp-color').textContent=P.variantes[vk].color; main.src=f[0];
-    box.innerHTML=f.map(function(x,j){return '<img src="'+x+'" data-f="'+x+'" class="'+(j?'':'on')+'" alt="">'}).join(''); thumbs(); updWA(); }});
+    box.innerHTML=f.map(function(x,j){return '<img src="'+x+'" data-f="'+x+'" class="'+(j?'':'on')+'" alt="'+P.nombre+' color '+P.variantes[vk].color.toLowerCase()+', foto '+(j+1)+'">'}).join(''); thumbs(); updWA(); }});
   document.querySelectorAll('.pp .t-btn').forEach(function(b){b.onclick=function(){ talla=b.dataset.t; document.querySelectorAll('.pp .t-btn').forEach(function(x){x.classList.toggle('on',x===b)}); updWA(); }});
   thumbs();
   document.querySelectorAll('#menu a').forEach(function(a){a.addEventListener('click',function(){document.getElementById('menu').classList.remove('open')})});

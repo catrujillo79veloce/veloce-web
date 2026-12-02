@@ -7,7 +7,7 @@ from generar_paginas import HEADER, FOOTER, WA_FLOAT, FONTS, SITE, wa
 
 SLUG = "envios-y-devoluciones"
 TITLE = "Veloce | Envíos, cambios y devoluciones"
-DESC = "Envío gratis a toda Colombia en compras desde $399.000. Entrega de 2 a 6 días hábiles. Cambios y devoluciones hasta 10 días y derecho de retracto de 5 días hábiles."
+DESC = "Envío gratis a toda Colombia en compras desde $399.000. Entrega de 2 a 6 días hábiles. Cambios y devoluciones hasta 10 días y retracto de 5 días hábiles."
 
 cuerpo = """      <h2>Envíos a toda Colombia</h2>
       <ul>
