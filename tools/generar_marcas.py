@@ -470,6 +470,8 @@ MARCAS = [
       </ul>
       <h3>¿T110 o T200?</h3>
       <p>El <b>T110</b> es la entrada a los simuladores inteligentes: hasta 600 W, pendientes de 6 % y conexión solo por Bluetooth con las apps. El <b>T200</b> es para entrenar más en serio: ±2,5 % de precisión, hasta 1.800 W, pendientes de 15 % y conexión por Bluetooth y ANT+, así que también funciona con tu ciclocomputador.</p>
+      <h3>¿Pedales P715 o bielas P515?</h3>
+      <p>Los pedales P715 miden cada pierna por separado y se pasan fácil de una bici a otra. Las bielas P515 miden en la araña la fuerza total de ambas piernas, tienen más batería (330 horas) y son la opción más económica para dejar instalado el potenciómetro en una sola bici.</p>
       <h3>Sensor de velocidad y cadencia</h3>
       <p>El S314 mide velocidad o cadencia según dónde lo instales, con ANT+ y Bluetooth. Ideal para el rodillo y para cuando el GPS pierde señal.</p>
       <h3>También para tu seguridad</h3>
