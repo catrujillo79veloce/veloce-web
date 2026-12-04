@@ -668,7 +668,7 @@ MARCAS = [
              ("¿Para qué edad es la Pushbike Extreme 12?", "Para niños y niñas de 2 a 5 años. Viene en naranja, azul índigo, verde limón, lila y rojo cereza."),
              ("¿Envían a otras ciudades?", "Sí. Hacemos envíos a toda Colombia, gratis en compras desde $399.000; por debajo de ese valor el envío cuesta $15.000.")]),
   dict(slug="gw-medellin", marca="GW", extra_marcas=[], miga="GW", corto="Bicicletas infantiles.",
-       title="Bicicletas infantiles GW en Medellín · Joy y Pushbike | Veloce",
+       title="Bicicletas infantiles GW en Medellín · Pushbike | Veloce",
        desc="Bicicletas GW en Medellín: Pushbike Extreme 12 de impulso y Joy 20 con frenos de disco y rueditas, en marco de magnesio. Tienda en El Poblado.",
        h1="GW<br>en Medellín.", og="img/productos/gw-joy-20-naranja.jpg",
        intro="Bicicletas para los más pequeños de la casa, listas para rodar, en nuestra tienda de El Poblado.",
