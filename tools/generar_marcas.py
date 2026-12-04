@@ -588,6 +588,24 @@ MARCAS = [
              ("¿La maleta XXF sirve para mi bicicleta?", "Sirve para bicicletas de ruta 700c y MTB de 26 y 27,5 pulgadas. Escríbenos con el modelo y la talla de tu bici y te confirmamos."),
              ("¿El rack XXF sirve para mi camioneta?", "Mide 130 cm de largo y va sobre la compuerta del platón. Revisa el ancho de la compuerta de tu camioneta o escríbenos y te ayudamos."),
              ("¿Envían productos XXF a otras ciudades?", "Sí. Hacemos envíos a toda Colombia, gratis en compras desde $399.000.")]),
+  dict(slug="lezyne-medellin", marca="Lezyne", miga="Lezyne", corto="Bombas para inflar tu bici.",
+       title="Lezyne en Medellín · Bomba de piso Macro HV | Veloce",
+       desc="Lezyne en Medellín: bomba de piso Macro HV Floor Drive de alto volumen, hasta 100 psi, con manómetro y cabezal Presta y Schrader. Tienda en El Poblado.",
+       h1="Lezyne<br>en Medellín.", og="img/productos/lezyne-macro-hv-1.jpg",
+       intro="Bombas resistentes y reparables para tener tus llantas siempre con la presión correcta, en nuestra tienda de El Poblado.",
+       cta="Preguntar por Lezyne", cta_msg="Hola Veloce, me interesan los productos Lezyne. ¿Qué tienen disponible?",
+       titulo_prod="Productos Lezyne.", titulo_det="Cada producto Lezyne en detalle", sin_prod="",
+       cuerpo="""      <h2>Lezyne: bombas que duran</h2>
+      <p>Lezyne es conocida por sus bombas bien construidas, con cilindros metálicos y piezas que se pueden reparar, así que no tienes que cambiarlas cada temporada.</p>
+      <h3>Macro HV Floor Drive: alto volumen</h3>
+      <p>Mueve mucho aire en cada bombeo, ideal para llantas anchas de MTB, gravel, ciudad y ruta tubeless. Llega hasta 100 psi y tiene manómetro grande y cabezal para válvulas Presta y Schrader.</p>
+      <h3>¿Qué presión usar?</h3>
+      <p>Depende del ancho de la llanta, tu peso y el terreno. En nuestro <a href="/taller-de-bicicletas-medellin">taller</a> te ayudamos a encontrar la presión correcta para tu bici.</p>""",
+       porque='        <li><b>Te asesoramos con la presión:</b> te decimos qué presión usar según tu bici, tus llantas y tu peso.</li>',
+       faqs=[("¿Dónde comprar una bomba Lezyne en Medellín?", "En Veloce, en el Mall Campestre Drive Inn, El Poblado. También puedes pedirla por WhatsApp al +57 305 245 1204."),
+             ("¿La Macro HV sirve para bicicleta de ruta?", "Llega hasta 100 psi, suficiente para ruta tubeless y llantas de 28 mm o más. Si usas presiones más altas con neumático de cámara, escríbenos y te recomendamos la mejor opción."),
+             ("¿Sirve para válvulas Presta y Schrader?", "Sí. Su cabezal ABS abatible funciona con las dos."),
+             ("¿Envían productos Lezyne a otras ciudades?", "Sí. Hacemos envíos a toda Colombia, gratis en compras desde $399.000; por debajo de ese valor el envío cuesta $15.000.")]),
 ]
 
 OUTLET = dict(slug="outlet", marca="Outlet", filtro="outlet", miga="Outlet", corto="Últimas unidades con grandes rebajas.",
