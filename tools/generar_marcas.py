@@ -488,11 +488,11 @@ MARCAS = [
              ("¿Los simuladores Magene se conectan a mi ciclocomputador?", "El T200 sí, porque tiene ANT+ FE-C además de Bluetooth. El T110 solo se conecta por Bluetooth a apps como Zwift, Rouvy o TrainerRoad desde el celular, la tablet o el computador."),
              ("¿Instalan el potenciómetro?", "Sí. En nuestro taller instalamos potenciómetros y los configuramos con tu ciclocomputador."),
              ("¿Envían productos Magene a otras ciudades?", "Sí. Hacemos envíos a toda Colombia, gratis en compras desde $399.000.")]),
-  dict(slug="wahoo-medellin", marca="Wahoo", miga="Wahoo", corto="Ciclocomputadores GPS y simulador.",
+  dict(slug="wahoo-medellin", marca="Wahoo", miga="Wahoo", corto="Ciclocomputadores, simulador y smart bike.",
        title="Wahoo en Medellín · ELEMNT y KICKR CORE 2 | Veloce",
-       desc="Wahoo en Medellín: ciclocomputadores ELEMNT ACE, ROAM 3 y BOLT 3 y simulador KICKR CORE 2, con precios en pesos. Tienda en El Poblado.",
+       desc="Wahoo en Medellín: ciclocomputadores ELEMNT ACE, ROAM 3 y BOLT 3, simulador KICKR CORE 2 y KICKR BIKE PRO, con precios en pesos.",
        h1="Wahoo<br>en Medellín.", og="img/productos/wahoo-roam3-1.jpg",
-       intro="Los ciclocomputadores GPS ELEMNT ACE, ROAM 3 y BOLT 3 y el simulador KICKR CORE 2, en nuestra tienda de El Poblado.",
+       intro="Los ciclocomputadores GPS ELEMNT ACE, ROAM 3 y BOLT 3 el simulador KICKR CORE 2 y la KICKR BIKE PRO, en nuestra tienda de El Poblado.",
        cta="Preguntar por Wahoo", cta_msg="Hola Veloce, me interesan los productos Wahoo. ¿Qué tienen disponible?",
        titulo_prod="Productos Wahoo.", titulo_det="Los Wahoo que tenemos, uno por uno", sin_prod="",
        cuerpo="""      <h2>Wahoo: ciclocomputadores fáciles de usar</h2>
@@ -508,6 +508,8 @@ MARCAS = [
       <h3>KICKR CORE 2: entrena en casa</h3>
       <p>El simulador de transmisión directa de Wahoo: hasta 1.800 W, pendientes de hasta 16%, Wi-Fi integrado y cassette de 11 velocidades incluido. Ajusta la resistencia solo según tu app de entrenamiento.</p>
       <p>Y si quieres una bici fija siempre lista, súmale el marco Zwift Ride: se ajusta a cualquier estatura y trae mandos con cambios virtuales.</p>
+      <h3>KICKR BIKE PRO: la experiencia completa</h3>
+      <p>La bicicleta de entrenamiento inteligente de Wahoo: hasta 2.500 W, se inclina físicamente en subidas y bajadas, tiene cambios virtuales al estilo Shimano, SRAM o Campagnolo y se ajusta en cinco puntos a tus medidas.</p>
       <p>Complétalo con el tapete KICKR de 91 x 190 cm: antideslizante, protege el piso del sudor y reduce el ruido.</p>
       <h3>¿Entrenas por potencia?</h3>
       <p>Un ciclocomputador es la pantalla de tus datos. Si quieres medir tus vatios, mira los <a href="/magene-medellin">pedales de potencia Magene</a>, y en nuestro <a href="/taller-de-bicicletas-medellin">taller</a> te instalamos y configuramos todo.</p>""",
