@@ -18,7 +18,7 @@ def bf_attr(p):
     """Precio de Black Friday: lo activa js/promo.js solo durante la campaña."""
     return f' data-bf="{p["bf"]}" data-normal="{p.get("antes") or p.get("precio")}"{" data-bf-sigue" if p.get("bfSigue") else ""}' if p.get("bf") else ""
 
-TIPO = {"Ruta": "Bicicleta de ruta", "Gravel": "Bicicleta gravel", "MTB": "Bicicleta MTB",
+TIPO = {"Ruta": "Bicicleta de ruta", "Gravel": "Bicicleta gravel", "MTB": "Bicicleta MTB", "Infantil": "Bicicleta infantil",
         "E-MTB": "Bicicleta eléctrica de montaña", "E-Ruta": "Bicicleta eléctrica de ruta", "Casco": "Casco", "Casco aero": "Casco aero",
         "Gafas": "Gafas", "Zapatillas": "Zapatillas", "Ciclocomputador": "Ciclocomputador", "Pedales": "Pedales de ruta", "Sillines": "Sillín", "Simulador": "Simulador inteligente", "Sensor": "Sensor de frecuencia cardíaca", "Luces": "Luz trasera", "Sensor VC": "Sensor de velocidad y cadencia", "Marco simulador": "Marco inteligente", "Smart bike": "Bicicleta inteligente", "Pantaloneta": "Pantaloneta de ciclismo"}
 

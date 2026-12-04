@@ -666,6 +666,24 @@ MARCAS = [
              ("¿Cuánto dura la badana?", "La badana italiana de la Deluxe está pensada para rodadas de hasta 8 horas."),
              ("¿Qué colores tienen?", "La Deluxe viene en 15 colores. Escríbenos para confirmar la disponibilidad de tu color y tu talla."),
              ("¿Envían a otras ciudades?", "Sí. Hacemos envíos a toda Colombia, gratis en compras desde $399.000; por debajo de ese valor el envío cuesta $15.000.")]),
+  dict(slug="gw-medellin", marca="GW", extra_marcas=[], miga="GW", corto="Bicicletas infantiles.",
+       title="Bicicletas GW en Medellín · Infantil Joy 20 | Veloce",
+       desc="Bicicletas GW en Medellín: infantil Joy 20 con marco de magnesio, frenos de disco, rueditas y canasta, en 7 colores. Tienda en El Poblado.",
+       h1="GW<br>en Medellín.", og="img/productos/gw-joy-20-naranja.jpg",
+       intro="Bicicletas para los más pequeños de la casa, listas para rodar, en nuestra tienda de El Poblado.",
+       cta="Preguntar por GW", cta_msg="Hola Veloce, me interesan las bicicletas GW. ¿Qué tienen disponible?",
+       titulo_prod="Bicicletas GW.", titulo_det="Cada bicicleta GW en detalle", sin_prod="",
+       cuerpo="""      <h2>GW Joy 20: la primera bici de verdad</h2>
+      <p>Marco de magnesio, frenos de disco y rin de 20 pulgadas. Trae rueditas de entrenamiento, canasta, guardabarros, timbre y protector de cadena, así que sale de la tienda lista para rodar.</p>
+      <h3>¿Qué tamaño necesito?</h3>
+      <p>Tráenos al niño o la niña a la tienda y le ayudamos a ver si el rin de 20 le queda bien, o escríbenos con su estatura.</p>
+      <h3>La dejamos lista</h3>
+      <p>En nuestro <a href="/taller-de-bicicletas-medellin">taller</a> armamos y ajustamos la bicicleta antes de entregarla.</p>""",
+       porque='        <li><b>Te la entregamos armada:</b> la dejamos ajustada y lista para rodar.</li>',
+       faqs=[("¿Dónde comprar bicicletas GW en Medellín?", "En Veloce, en el Mall Campestre Drive Inn, El Poblado. También puedes pedirla por WhatsApp al +57 305 245 1204."),
+             ("¿La GW Joy 20 trae rueditas?", "Sí. Incluye rueditas de entrenamiento, canasta, guardabarros, timbre y protector de cadena."),
+             ("¿Qué colores tiene?", "Naranja neón, verde neón, rojo neón, gris dark, fucsia mora, morado uva y azul francés. Escríbenos para confirmar disponibilidad."),
+             ("¿Envían a otras ciudades?", "Sí. Hacemos envíos a toda Colombia, gratis en compras desde $399.000.")]),
 ]
 
 OUTLET = dict(slug="outlet", marca="Outlet", filtro="outlet", miga="Outlet", corto="Últimas unidades con grandes rebajas.",
