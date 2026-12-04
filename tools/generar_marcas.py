@@ -617,7 +617,7 @@ MARCAS = [
       <h3>Flow Cage SL: portabidón de carga lateral</h3>
       <p>El bidón entra y sale por un lado, ideal para cuadros pequeños o de doble suspensión donde no cabe sacarlo hacia arriba.</p>
       <h3>Flow Caddy: todo en el portabidón</h3>
-      <p>Un bote con tapa de rosca que va en el portabidón, con organizador para desmontadores, CO2 y multiherramienta. Ideal si no quieres bolsas en la bici.</p>
+      <p>Un contenedor rígido con tapa de rosca resistente al agua que va en el portabidón. Ideal si no quieres bolsas en la bici.</p>
       <h3>Energy Caddy XL: la comida a mano</h3>
       <p>Bolsa de 0,8 litros para el tubo superior, con compartimento impermeable. Lleva geles, barras y el celular al alcance para fondos largos, gravel y bikepacking.</p>
       <h3>Pocket Drive HV: la bomba para la salida</h3>
