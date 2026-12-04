@@ -648,8 +648,8 @@ MARCAS = [
              ("¿El Zwift Ride incluye el simulador?", "No. Es solo el marco; necesitas un simulador Zwift Ready o compatible con Zwift Cog, como el Wahoo KICKR CORE 2."),
              ("¿Para qué estaturas sirve?", "La altura del sillín se ajusta de 60 a 87 cm, así que lo puede usar casi toda la familia. El peso máximo del ciclista es 120 kg."),
              ("¿Envían el Zwift Ride a otras ciudades?", "Sí. Hacemos envíos a toda Colombia, gratis en compras desde $399.000.")]),  dict(slug="winner-medellin", marca="Winner", extra_marcas=[], miga="Winner", corto="Pantalonetas de ciclismo.",
-       title="Winner en Medellín · Pantalonetas Deluxe e Hibrid | Veloce",
-       desc="Pantalonetas de ciclismo Winner en Medellín: Deluxe sin costuras con badana italiana e Hibrid con badana nacional. Tienda en El Poblado.",
+       title="Winner en Medellín · Pantalonetas de ciclismo | Veloce",
+       desc="Pantalonetas de ciclismo Winner en Medellín para hombre y mujer: Deluxe sin costuras con badana italiana e Hibrid. Tienda en El Poblado.",
        h1="Winner<br>en Medellín.", og="img/productos/winner-deluxe-negro.jpg",
        intro="Pantalonetas de ciclismo cómodas para rodadas largas, en nuestra tienda de El Poblado.",
        cta="Preguntar por Winner", cta_msg="Hola Veloce, me interesan las pantalonetas Winner. ¿Qué tallas y colores tienen?",
@@ -658,6 +658,7 @@ MARCAS = [
       <p>La pantaloneta Winner Deluxe sin costuras usa tela de alta compresión y badana italiana pensada para rodadas de hasta 8 horas.</p>
       <h3>¿Deluxe o Hibrid?</h3>
       <p>La Deluxe no tiene costuras y lleva badana italiana para hasta 8 horas. La Hibrid usa costuras planas y badana nacional para hasta 7 horas, a un precio más económico.</p>
+      <p>La Deluxe sin costuras también viene en versión para mujer, en tallas S a L y 16 colores.</p>
       <h3>¿Qué talla elijo?</h3>
       <p>Viene en tallas S a 2XL. Escríbenos con tu estatura y tu peso y te ayudamos a elegir; también puedes medírtela en la tienda.</p>""",
        porque='        <li><b>Te ayudamos con la talla:</b> te asesoramos según tu estatura y tu peso, o te la mides en la tienda.</li>',
