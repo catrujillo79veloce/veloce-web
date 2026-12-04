@@ -452,11 +452,11 @@ MARCAS = [
              ("¿Qué talla de Wilier necesito?", "La Wilier Garda y la Filante SL vienen en tallas XS a XXL. En la página de cada modelo está la guía de tallas según tu estatura, y con el bike fit Retül elegimos la talla exacta."),
              ("¿La bicicleta incluye bike fit?", "Sí. Toda bicicleta de más de $8.000.000 que compres en Veloce incluye bike fit Retül gratis."),
              ("¿Envían bicicletas Wilier a otras ciudades?", "Sí. Hacemos envíos a toda Colombia, gratis en compras desde $399.000.")]),
-  dict(slug="magene-medellin", marca="Magene", miga="Magene", corto="Ciclocomputadores y pedales de potencia.",
-       title="Magene en Medellín · C706 y pedales de potencia | Veloce",
-       desc="Magene en Medellín: ciclocomputador GPS C706 y pedales de potencia P715 para entrenar por vatios. Instalación en nuestro taller. Tienda en El Poblado.",
+  dict(slug="magene-medellin", marca="Magene", miga="Magene", corto="Ciclocomputadores, potencia y simuladores.",
+       title="Magene en Medellín · C706, pedales P715 y simulador T110 | Veloce",
+       desc="Magene en Medellín: ciclocomputador C706, pedales de potencia P715 y simulador T110 para entrenar en casa. Instalación en nuestro taller. El Poblado.",
        h1="Magene<br>en Medellín.", og="img/productos/magene-p715-1.jpg",
-       intro="Tecnología para entrenar por potencia: el ciclocomputador GPS C706 y los pedales de potencia P715, en nuestra tienda de El Poblado.",
+       intro="Tecnología para entrenar por potencia: el ciclocomputador C706, los pedales de potencia P715 y el simulador T110, en nuestra tienda de El Poblado.",
        cta="Preguntar por Magene", cta_msg="Hola Veloce, me interesan los productos Magene. ¿Qué tienen disponible?",
        titulo_prod="Productos Magene.", titulo_det="Cada producto Magene en detalle", sin_prod="",
        cuerpo="""      <h2>Magene: entrenar con datos</h2>
@@ -465,6 +465,7 @@ MARCAS = [
       <ul>
         <li><b>Un potenciómetro:</b> los pedales P715 miden la potencia de cada pierna por separado y se instalan como cualquier pedal.</li>
         <li><b>Un ciclocomputador:</b> el C706 muestra tus vatios en vivo, guarda tus salidas y te guía con GPS e indicaciones por voz.</li>
+        <li><b>Un simulador para entrenar en casa:</b> el T110 es de transmisión directa, ajusta la resistencia solo y funciona con Zwift, Rouvy y TrainerRoad.</li>
       </ul>
       <p>La potencia, medida en vatios, no depende del viento ni de la pendiente, y por eso es la forma más confiable de saber si estás mejorando.</p>
       <h3>Entrena con nosotros</h3>
@@ -473,6 +474,8 @@ MARCAS = [
        faqs=[("¿Dónde comprar productos Magene en Medellín?", "En Veloce, en el Mall Campestre Drive Inn, El Poblado. También puedes pedirlos por WhatsApp al +57 305 245 1204."),
              ("¿Los pedales Magene P715 sirven para mi bicicleta?", "Se instalan como cualquier pedal y hay versiones para calas Shimano SPD-SL y Look KEO. Escríbenos y te confirmamos cuál tenemos disponible."),
              ("¿El Magene C706 funciona con otros potenciómetros y sensores?", "Sí. Es compatible con potenciómetros y sensores, y también con los segmentos de Strava."),
+             ("¿El simulador Magene T110 incluye casete?", "No. Lo vendemos aparte y lo instalamos en nuestro taller. Es compatible con casetes Shimano y SRAM de 8 a 11 velocidades y Shimano de 12."),
+             ("¿El Magene T110 se conecta a mi ciclocomputador?", "No. Se conecta por Bluetooth a apps como Zwift, Rouvy o TrainerRoad desde el celular, la tablet o el computador, pero no tiene ANT+ para conectarse a un ciclocomputador."),
              ("¿Instalan el potenciómetro?", "Sí. En nuestro taller instalamos potenciómetros y los configuramos con tu ciclocomputador."),
              ("¿Envían productos Magene a otras ciudades?", "Sí. Hacemos envíos a toda Colombia, gratis en compras desde $399.000.")]),
   dict(slug="wahoo-medellin", marca="Wahoo", miga="Wahoo", corto="Ciclocomputadores GPS.",
