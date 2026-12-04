@@ -620,6 +620,7 @@ MARCAS = [
       <p>Un contenedor rígido con tapa de rosca resistente al agua que va en el portabidón. Ideal si no quieres bolsas en la bici.</p>
       <h3>Energy Caddy XL: la comida a mano</h3>
       <p>Bolsa de 0,8 litros para el tubo superior, con compartimento impermeable. Lleva geles, barras y el celular al alcance para fondos largos, gravel y bikepacking.</p>
+      <p>Si buscas algo más aerodinámico, la Aero Energy Caddy tiene 0,7 litros, es resistente al agua y además se puede atornillar al tubo superior. Pensada para triatlón y gravel.</p>
       <h3>Pocket Drive HV: la bomba para la salida</h3>
       <p>Bomba de mano de 93 g y alto volumen, hasta 90 psi, con manguera flexible para Presta y Schrader y soporte para el marco. La compañera ideal de la multiherramienta.</p>
       <h3>¿Qué presión usar?</h3>
