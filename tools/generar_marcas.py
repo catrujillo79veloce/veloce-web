@@ -609,6 +609,8 @@ MARCAS = [
       <p>La Road Caddy es la más sencilla y compacta, con un solo compartimento. La M-Caddy es un poco más grande (0,4 litros) y tiene bolsillos organizadores y un compartimento aparte para la multiherramienta o el celular.</p>
       <h3>Pocket Organizer: el bolsillo ordenado</h3>
       <p>Si prefieres llevar todo en el maillot, esta cartera de 50 g tiene un lugar para la multiherramienta, el CO2, las tarjetas y el efectivo, con cierre impermeable.</p>
+      <h3>Flow Cage SL: portabidón de carga lateral</h3>
+      <p>El bidón entra y sale por un lado, ideal para cuadros pequeños o de doble suspensión donde no cabe sacarlo hacia arriba.</p>
       <h3>Energy Caddy XL: la comida a mano</h3>
       <p>Bolsa de 0,8 litros para el tubo superior, con compartimento impermeable. Lleva geles, barras y el celular al alcance para fondos largos, gravel y bikepacking.</p>
       <h3>¿Qué presión usar?</h3>
