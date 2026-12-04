@@ -590,7 +590,7 @@ MARCAS = [
              ("¿Envían productos XXF a otras ciudades?", "Sí. Hacemos envíos a toda Colombia, gratis en compras desde $399.000.")]),
   dict(slug="lezyne-medellin", marca="Lezyne", miga="Lezyne", corto="Bombas, herramientas y bolsas.",
        title="Lezyne en Medellín · Bombas, herramientas y bolsas | Veloce",
-       desc="Lezyne en Medellín: bomba de piso Macro HV, multiherramientas RAP II 8 y V PRO 11 y bolsas Road Caddy, M-Caddy y Energy Caddy XL, en pesos.",
+       desc="Lezyne en Medellín: bomba de piso Macro HV, multiherramientas RAP II 8 y V PRO 11 bolsas Caddy y Pocket Organizer, con precios en pesos.",
        h1="Lezyne<br>en Medellín.", og="img/productos/lezyne-macro-hv-1.jpg",
        intro="Bombas resistentes y herramientas compactas para mantener tu bici a punto, en nuestra tienda de El Poblado.",
        cta="Preguntar por Lezyne", cta_msg="Hola Veloce, me interesan los productos Lezyne. ¿Qué tienen disponible?",
@@ -607,6 +607,8 @@ MARCAS = [
       <p>Una bolsa compacta de 71,5 g que se instala con una sola correa de velcro, con cremallera impermeable y apertura amplia. Guarda ahí tu multiherramienta, la cámara de repuesto y los desmontadores.</p>
       <h3>¿Road Caddy o M-Caddy?</h3>
       <p>La Road Caddy es la más sencilla y compacta, con un solo compartimento. La M-Caddy es un poco más grande (0,4 litros) y tiene bolsillos organizadores y un compartimento aparte para la multiherramienta o el celular.</p>
+      <h3>Pocket Organizer: el bolsillo ordenado</h3>
+      <p>Si prefieres llevar todo en el maillot, esta cartera de 50 g tiene un lugar para la multiherramienta, el CO2, las tarjetas y el efectivo, con cierre impermeable.</p>
       <h3>Energy Caddy XL: la comida a mano</h3>
       <p>Bolsa de 0,8 litros para el tubo superior, con compartimento impermeable. Lleva geles, barras y el celular al alcance para fondos largos, gravel y bikepacking.</p>
       <h3>¿Qué presión usar?</h3>
