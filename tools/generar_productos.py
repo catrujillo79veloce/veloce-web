@@ -109,7 +109,9 @@ def pagina(p):
     tallas = ""
     if p.get("tallas"):
         tb = "".join(f'<button class="t-btn" data-t="{t}">{t}</button>' for t in p["tallas"])
-        tallas = f'<div class="m-opt"><h4>{"Ancho" if p["cat"] == "Sillines" else "Talla"}{" (EU)" if p["cat"] == "Zapatillas" else ""}</h4><div class="t-row">{tb}</div></div>'
+        nota_t = f'<p style="margin:.5rem 0 0;font-size:.9rem;opacity:.8">{p["tallaNota"]}</p>' if p.get("tallaNota") else ""
+        tit_t = "Ancho" if p["cat"] == "Sillines" else ("Largo de biela" if p["cat"] == "Potenciómetro" else "Talla")
+        tallas = f'<div class="m-opt"><h4>{tit_t}{" (EU)" if p["cat"] == "Zapatillas" else ""}</h4><div class="t-row">{tb}</div>{nota_t}</div>'
     specs = "".join(f"<li>{x}</li>" for x in p.get("specs") or [])
     if p.get("fit"): specs += '<li><b style="color:#1e9be0">Incluye bike fit Retül GRATIS</b></li>'
     precio_html = (f"<s>{antes}</s> " if antes else "") + (precio or "Precio según configuración")
