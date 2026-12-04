@@ -588,9 +588,9 @@ MARCAS = [
              ("¿La maleta XXF sirve para mi bicicleta?", "Sirve para bicicletas de ruta 700c y MTB de 26 y 27,5 pulgadas. Escríbenos con el modelo y la talla de tu bici y te confirmamos."),
              ("¿El rack XXF sirve para mi camioneta?", "Mide 130 cm de largo y va sobre la compuerta del platón. Revisa el ancho de la compuerta de tu camioneta o escríbenos y te ayudamos."),
              ("¿Envían productos XXF a otras ciudades?", "Sí. Hacemos envíos a toda Colombia, gratis en compras desde $399.000.")]),
-  dict(slug="lezyne-medellin", marca="Lezyne", miga="Lezyne", corto="Bombas y herramientas para tu bici.",
-       title="Lezyne en Medellín · Bombas y herramientas | Veloce",
-       desc="Lezyne en Medellín: bomba de piso Macro HV Floor Drive y multiherramientas RAP II 8 y V PRO 11, con precios en pesos. Tienda en El Poblado.",
+  dict(slug="lezyne-medellin", marca="Lezyne", miga="Lezyne", corto="Bombas, herramientas y bolsas.",
+       title="Lezyne en Medellín · Bombas, herramientas y bolsas | Veloce",
+       desc="Lezyne en Medellín: bomba de piso Macro HV, multiherramientas RAP II 8 y V PRO 11 y bolsa de sillín Road Caddy, con precios en pesos.",
        h1="Lezyne<br>en Medellín.", og="img/productos/lezyne-macro-hv-1.jpg",
        intro="Bombas resistentes y herramientas compactas para mantener tu bici a punto, en nuestra tienda de El Poblado.",
        cta="Preguntar por Lezyne", cta_msg="Hola Veloce, me interesan los productos Lezyne. ¿Qué tienen disponible?",
@@ -603,6 +603,8 @@ MARCAS = [
       <p>Ocho funciones en 89 g: llaves Allen de 2,5 a 6 mm, Torx T10 y T25 y destornillador de cruz, con puntas largas anticorrosión. Lo que necesitas para los ajustes en la ruta.</p>
       <h3>V PRO 11: más funciones para ruta y MTB</h3>
       <p>Once funciones en 93 g: suma la llave Allen de 2 y de 8 mm y el Torx T30 a lo que trae la RAP II 8. Si quieres una sola herramienta que lo resuelva casi todo, esta es la opción.</p>
+      <h3>Road Caddy: lleva todo bajo el sillín</h3>
+      <p>Una bolsa compacta de 71,5 g que se instala con una sola correa de velcro, con cremallera impermeable y apertura amplia. Guarda ahí tu multiherramienta, la cámara de repuesto y los desmontadores.</p>
       <h3>¿Qué presión usar?</h3>
       <p>Depende del ancho de la llanta, tu peso y el terreno. En nuestro <a href="/taller-de-bicicletas-medellin">taller</a> te ayudamos a encontrar la presión correcta para tu bici.</p>""",
        porque='        <li><b>Te asesoramos con la presión:</b> te decimos qué presión usar según tu bici, tus llantas y tu peso.</li>',
