@@ -590,7 +590,7 @@ MARCAS = [
              ("¿Envían productos XXF a otras ciudades?", "Sí. Hacemos envíos a toda Colombia, gratis en compras desde $399.000.")]),
   dict(slug="lezyne-medellin", marca="Lezyne", miga="Lezyne", corto="Bombas, herramientas y bolsas.",
        title="Lezyne en Medellín · Bombas, herramientas y bolsas | Veloce",
-       desc="Lezyne en Medellín: bomba de piso Macro HV, multiherramientas RAP II 8 y V PRO 11 y bolsa de sillín Road Caddy, con precios en pesos.",
+       desc="Lezyne en Medellín: bomba de piso Macro HV, multiherramientas RAP II 8 y V PRO 11 y bolsas Road Caddy y Energy Caddy XL, con precios en pesos.",
        h1="Lezyne<br>en Medellín.", og="img/productos/lezyne-macro-hv-1.jpg",
        intro="Bombas resistentes y herramientas compactas para mantener tu bici a punto, en nuestra tienda de El Poblado.",
        cta="Preguntar por Lezyne", cta_msg="Hola Veloce, me interesan los productos Lezyne. ¿Qué tienen disponible?",
@@ -605,6 +605,8 @@ MARCAS = [
       <p>Once funciones en 93 g: suma la llave Allen de 2 y de 8 mm y el Torx T30 a lo que trae la RAP II 8. Si quieres una sola herramienta que lo resuelva casi todo, esta es la opción.</p>
       <h3>Road Caddy: lleva todo bajo el sillín</h3>
       <p>Una bolsa compacta de 71,5 g que se instala con una sola correa de velcro, con cremallera impermeable y apertura amplia. Guarda ahí tu multiherramienta, la cámara de repuesto y los desmontadores.</p>
+      <h3>Energy Caddy XL: la comida a mano</h3>
+      <p>Bolsa de 0,8 litros para el tubo superior, con compartimento impermeable. Lleva geles, barras y el celular al alcance para fondos largos, gravel y bikepacking.</p>
       <h3>¿Qué presión usar?</h3>
       <p>Depende del ancho de la llanta, tu peso y el terreno. En nuestro <a href="/taller-de-bicicletas-medellin">taller</a> te ayudamos a encontrar la presión correcta para tu bici.</p>""",
        porque='        <li><b>Te asesoramos con la presión:</b> te decimos qué presión usar según tu bici, tus llantas y tu peso.</li>',
