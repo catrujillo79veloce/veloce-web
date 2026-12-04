@@ -590,7 +590,7 @@ MARCAS = [
              ("¿Envían productos XXF a otras ciudades?", "Sí. Hacemos envíos a toda Colombia, gratis en compras desde $399.000.")]),
   dict(slug="lezyne-medellin", marca="Lezyne", miga="Lezyne", corto="Bombas, herramientas y bolsas.",
        title="Lezyne en Medellín · Bombas, herramientas y bolsas | Veloce",
-       desc="Lezyne en Medellín: bomba de piso Macro HV, multiherramientas RAP II 8 y V PRO 11, bolsas Caddy, luz Stick+ Drive y más, en pesos.",
+       desc="Lezyne en Medellín: bomba de piso Macro HV, multiherramientas RAP II 8 y V PRO 11, bolsas Caddy, luces traseras y más, en pesos.",
        h1="Lezyne<br>en Medellín.", og="img/productos/lezyne-macro-hv-1.jpg",
        intro="Bombas resistentes y herramientas compactas para mantener tu bici a punto, en nuestra tienda de El Poblado.",
        cta="Preguntar por Lezyne", cta_msg="Hola Veloce, me interesan los productos Lezyne. ¿Qué tienen disponible?",
@@ -605,6 +605,7 @@ MARCAS = [
       <p>Once funciones en 93 g: suma la llave Allen de 2 y de 8 mm y el Torx T30 a lo que trae la RAP II 8. Si quieres una sola herramienta que lo resuelva casi todo, esta es la opción.</p>
       <h3>Stick+ Drive: que te vean</h3>
       <p>Luz trasera de 40 lúmenes con visibilidad de 270°, modo de destello para el día y carga USB directa sin cable. Pesa 28 g y resiste la lluvia.</p>
+      <p>¿Quieres más potencia? La KTV Drive Pro+ llega a 150 lúmenes, con seis modos y hasta 20 horas de batería.</p>
       <h3>Pocket Torque Drive: el torque exacto</h3>
       <p>Torquímetro de bolsillo de 2 a 6 Nm con seis puntas y estuche. Si tu bici tiene piezas de carbono, es la forma segura de apretar manubrio, potencia y tija sin dañarlas.</p>
       <h3>Road Caddy: lleva todo bajo el sillín</h3>
