@@ -108,7 +108,7 @@ def faqs_precio(prods):
     return out
 
 def pagina(m):
-    prods = [p for p in productos if (p.get(m["filtro"]) if m.get("filtro") else p["marca"] == m["marca"])]
+    prods = [p for p in productos if (p.get(m["filtro"]) if m.get("filtro") else (p["marca"] == m["marca"] or p["marca"] in m.get("extra_marcas", [])))]
     m = dict(m, faqs=list(m["faqs"]) + faqs_precio(prods))
     grid = "".join(tarjeta(p) for p in prods)
     if prods:
@@ -488,7 +488,7 @@ MARCAS = [
              ("¿Los simuladores Magene se conectan a mi ciclocomputador?", "El T200 sí, porque tiene ANT+ FE-C además de Bluetooth. El T110 solo se conecta por Bluetooth a apps como Zwift, Rouvy o TrainerRoad desde el celular, la tablet o el computador."),
              ("¿Instalan el potenciómetro?", "Sí. En nuestro taller instalamos potenciómetros y los configuramos con tu ciclocomputador."),
              ("¿Envían productos Magene a otras ciudades?", "Sí. Hacemos envíos a toda Colombia, gratis en compras desde $399.000.")]),
-  dict(slug="wahoo-medellin", marca="Wahoo", miga="Wahoo", corto="Ciclocomputadores, simulador y smart bike.",
+  dict(slug="wahoo-medellin", marca="Wahoo", extra_marcas=["Zwift"], miga="Wahoo", corto="Ciclocomputadores, simulador y smart bike.",
        title="Wahoo en Medellín · ELEMNT y KICKR CORE 2 | Veloce",
        desc="Wahoo en Medellín: ciclocomputadores ELEMNT ACE, ROAM 3 y BOLT 3, simulador KICKR CORE 2 y KICKR BIKE PRO, con precios en pesos.",
        h1="Wahoo<br>en Medellín.", og="img/productos/wahoo-roam3-1.jpg",
@@ -608,6 +608,24 @@ MARCAS = [
              ("¿La Macro HV sirve para bicicleta de ruta?", "Llega hasta 100 psi, suficiente para ruta tubeless y llantas de 28 mm o más. Si usas presiones más altas con neumático de cámara, escríbenos y te recomendamos la mejor opción."),
              ("¿Sirve para válvulas Presta y Schrader?", "Sí. Su cabezal ABS abatible funciona con las dos."),
              ("¿Envían productos Lezyne a otras ciudades?", "Sí. Hacemos envíos a toda Colombia, gratis en compras desde $399.000; por debajo de ese valor el envío cuesta $15.000.")]),
+  dict(slug="zwift-medellin", marca="Zwift", extra_marcas=[], miga="Zwift", corto="Marco Zwift Ride para entrenar en casa.",
+       title="Zwift Ride en Medellín · Marco inteligente | Veloce",
+       desc="Zwift Ride en Medellín: marco inteligente para simulador con mandos y cambios virtuales, ajustable a cualquier estatura. Funciona con el KICKR CORE 2.",
+       h1="Zwift<br>en Medellín.", og="img/productos/zwift-ride-1.jpg",
+       intro="El marco Zwift Ride convierte tu simulador en una bici fija siempre lista para toda la familia. Conócelo en nuestra tienda de El Poblado.",
+       cta="Preguntar por Zwift Ride", cta_msg="Hola Veloce, me interesa el marco Zwift Ride. ¿Lo tienen disponible?",
+       titulo_prod="Productos Zwift.", titulo_det="El Zwift Ride en detalle", sin_prod="",
+       cuerpo="""      <h2>Zwift Ride: tu bici de entrenamiento en casa</h2>
+      <p>Con el marco Zwift Ride no tienes que montar y desmontar tu bicicleta cada vez que entrenas. Se ajusta en segundos a distintas estaturas y en el manillar tiene mandos para hacer cambios virtuales, girar y moverte por Zwift sin soltar las manos.</p>
+      <h3>¿Qué necesito para usarlo?</h3>
+      <p>El Zwift Ride es solo el marco: necesitas un simulador Zwift Ready o compatible con Zwift Cog. Funciona con el <a href="/producto/wahoo-kickr-core-2">Wahoo KICKR CORE 2</a> que también tenemos, y en nuestro <a href="/taller-de-bicicletas-medellin">taller</a> te lo dejamos armado.</p>
+      <h3>Completa tu espacio de entrenamiento</h3>
+      <p>Mira también el tapete y la mesa KICKR en nuestra página de <a href="/wahoo-medellin">Wahoo</a>.</p>""",
+       porque='        <li><b>Te lo entregamos armado:</b> instalamos el marco sobre tu simulador y lo dejamos listo para entrenar.</li>',
+       faqs=[("¿Dónde comprar el Zwift Ride en Medellín?", "En Veloce, en el Mall Campestre Drive Inn, El Poblado. También puedes pedirlo por WhatsApp al +57 305 245 1204."),
+             ("¿El Zwift Ride incluye el simulador?", "No. Es solo el marco; necesitas un simulador Zwift Ready o compatible con Zwift Cog, como el Wahoo KICKR CORE 2."),
+             ("¿Para qué estaturas sirve?", "La altura del sillín se ajusta de 60 a 87 cm, así que lo puede usar casi toda la familia. El peso máximo del ciclista es 120 kg."),
+             ("¿Envían el Zwift Ride a otras ciudades?", "Sí. Hacemos envíos a toda Colombia, gratis en compras desde $399.000.")]),
 ]
 
 OUTLET = dict(slug="outlet", marca="Outlet", filtro="outlet", miga="Outlet", corto="Últimas unidades con grandes rebajas.",
