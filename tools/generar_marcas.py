@@ -658,7 +658,7 @@ MARCAS = [
       <p>La pantaloneta Winner Deluxe sin costuras usa tela de alta compresión y badana italiana pensada para rodadas de hasta 8 horas.</p>
       <h3>¿Deluxe o Hibrid?</h3>
       <p>La Deluxe no tiene costuras y lleva badana italiana para hasta 8 horas. La Hibrid usa costuras planas y badana nacional para hasta 7 horas, a un precio más económico.</p>
-      <p>La Deluxe sin costuras también viene en versión para mujer, en tallas S a L y 16 colores.</p>
+      <p>La Deluxe sin costuras también viene en versión para mujer, en tallas S a L y 15 colores.</p>
       <h3>¿Qué talla elijo?</h3>
       <p>Viene en tallas S a 2XL. Escríbenos con tu estatura y tu peso y te ayudamos a elegir; también puedes medírtela en la tienda.</p>""",
        porque='        <li><b>Te ayudamos con la talla:</b> te asesoramos según tu estatura y tu peso, o te la mides en la tienda.</li>',
