@@ -20,7 +20,7 @@ def bf_attr(p):
 
 TIPO = {"Ruta": "Bicicleta de ruta", "Gravel": "Bicicleta gravel", "MTB": "Bicicleta MTB",
         "E-MTB": "Bicicleta eléctrica de montaña", "E-Ruta": "Bicicleta eléctrica de ruta", "Casco": "Casco", "Casco aero": "Casco aero",
-        "Gafas": "Gafas", "Zapatillas": "Zapatillas", "Ciclocomputador": "Ciclocomputador", "Pedales": "Pedales de ruta", "Sillines": "Sillín", "Simulador": "Simulador inteligente", "Sensor": "Sensor de frecuencia cardíaca"}
+        "Gafas": "Gafas", "Zapatillas": "Zapatillas", "Ciclocomputador": "Ciclocomputador", "Pedales": "Pedales de ruta", "Sillines": "Sillín", "Simulador": "Simulador inteligente", "Sensor": "Sensor de frecuencia cardíaca", "Luces": "Luz trasera inteligente"}
 
 def nombre_largo(p):
     """'Bicicleta de ruta Colnago V3 Black Edition', 'Casco Kask Mojito³', 'Zapatillas Sidi MTB Speed'..."""

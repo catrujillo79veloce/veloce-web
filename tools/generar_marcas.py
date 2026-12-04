@@ -470,6 +470,8 @@ MARCAS = [
       </ul>
       <h3>¿T110 o T200?</h3>
       <p>El <b>T110</b> es la entrada a los simuladores inteligentes: hasta 600 W, pendientes de 6 % y conexión solo por Bluetooth con las apps. El <b>T200</b> es para entrenar más en serio: ±2,5 % de precisión, hasta 1.800 W, pendientes de 15 % y conexión por Bluetooth y ANT+, así que también funciona con tu ciclocomputador.</p>
+      <h3>También para tu seguridad</h3>
+      <p>La luz trasera L308 tiene sensor de frenado, se apaga y enciende sola, y te deja mostrar figuras y mensajes personalizados desde la app.</p>
       <p>La potencia, medida en vatios, no depende del viento ni de la pendiente, y por eso es la forma más confiable de saber si estás mejorando.</p>
       <h3>Entrena con nosotros</h3>
       <p>Si quieres sacarle provecho a tus datos, en nuestro <a href="/centro-de-entrenamiento-ciclismo-medellin">centro de entrenamiento</a> hacemos clases por potencia en simulador.</p>""",
