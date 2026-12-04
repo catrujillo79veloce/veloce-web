@@ -510,7 +510,7 @@ MARCAS = [
       <p>Y si quieres una bici fija siempre lista, súmale el marco Zwift Ride: se ajusta a cualquier estatura y trae mandos con cambios virtuales.</p>
       <h3>KICKR BIKE PRO: la experiencia completa</h3>
       <p>La bicicleta de entrenamiento inteligente de Wahoo: hasta 2.500 W, se inclina físicamente en subidas y bajadas, tiene cambios virtuales al estilo Shimano, SRAM o Campagnolo y se ajusta en cinco puntos a tus medidas.</p>
-      <p>Complétalo con el tapete KICKR de 91 x 190 cm: antideslizante, protege el piso del sudor y reduce el ruido.</p>
+      <p>Complétalo con el tapete KICKR de 91 x 190 cm, que protege el piso y reduce el ruido, y con la mesa KICKR DESK 2, ajustable de 84 a 122 cm, para tener a mano la tablet, el celular y las botellas.</p>
       <h3>¿Entrenas por potencia?</h3>
       <p>Un ciclocomputador es la pantalla de tus datos. Si quieres medir tus vatios, mira los <a href="/magene-medellin">pedales de potencia Magene</a>, y en nuestro <a href="/taller-de-bicicletas-medellin">taller</a> te instalamos y configuramos todo.</p>""",
        porque='        <li><b>Te lo entregamos configurado:</b> te ayudamos a emparejarlo con tu celular y tus sensores.</li>',
