@@ -618,6 +618,8 @@ MARCAS = [
       <p>El bidón entra y sale por un lado, ideal para cuadros pequeños o de doble suspensión donde no cabe sacarlo hacia arriba.</p>
       <h3>Energy Caddy XL: la comida a mano</h3>
       <p>Bolsa de 0,8 litros para el tubo superior, con compartimento impermeable. Lleva geles, barras y el celular al alcance para fondos largos, gravel y bikepacking.</p>
+      <h3>Pocket Drive HV: la bomba para la salida</h3>
+      <p>Bomba de mano de 93 g y alto volumen, hasta 90 psi, con manguera flexible para Presta y Schrader y soporte para el marco. La compañera ideal de la multiherramienta.</p>
       <h3>¿Qué presión usar?</h3>
       <p>Depende del ancho de la llanta, tu peso y el terreno. En nuestro <a href="/taller-de-bicicletas-medellin">taller</a> te ayudamos a encontrar la presión correcta para tu bici.</p>""",
        porque='        <li><b>Te asesoramos con la presión:</b> te decimos qué presión usar según tu bici, tus llantas y tu peso.</li>',
