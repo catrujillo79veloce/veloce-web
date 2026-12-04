@@ -651,11 +651,11 @@ MARCAS = [
        title="Winner en Medellín · Pantaloneta Deluxe | Veloce",
        desc="Pantalonetas de ciclismo Winner en Medellín: Deluxe sin costuras con badana italiana para hasta 8 horas, en 15 colores. Tienda en El Poblado.",
        h1="Winner<br>en Medellín.", og="img/productos/winner-deluxe-negro.jpg",
-       intro="Pantalonetas de ciclismo hechas en Colombia, cómodas para rodadas largas, en nuestra tienda de El Poblado.",
+       intro="Pantalonetas de ciclismo cómodas para rodadas largas, en nuestra tienda de El Poblado.",
        cta="Preguntar por Winner", cta_msg="Hola Veloce, me interesan las pantalonetas Winner. ¿Qué tallas y colores tienen?",
        titulo_prod="Productos Winner.", titulo_det="Cada producto Winner en detalle", sin_prod="",
        cuerpo="""      <h2>Winner: comodidad para rodar horas</h2>
-      <p>Winner es una marca colombiana de ropa de ciclismo. Su pantaloneta Deluxe sin costuras usa tela de alta compresión y badana italiana pensada para rodadas de hasta 8 horas.</p>
+      <p>La pantaloneta Winner Deluxe sin costuras usa tela de alta compresión y badana italiana pensada para rodadas de hasta 8 horas.</p>
       <h3>¿Qué talla elijo?</h3>
       <p>Viene en tallas S a 2XL. Escríbenos con tu estatura y tu peso y te ayudamos a elegir; también puedes medírtela en la tienda.</p>""",
        porque='        <li><b>Te ayudamos con la talla:</b> te asesoramos según tu estatura y tu peso, o te la mides en la tienda.</li>',
