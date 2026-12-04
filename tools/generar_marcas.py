@@ -647,7 +647,22 @@ MARCAS = [
        faqs=[("¿Dónde comprar el Zwift Ride en Medellín?", "En Veloce, en el Mall Campestre Drive Inn, El Poblado. También puedes pedirlo por WhatsApp al +57 305 245 1204."),
              ("¿El Zwift Ride incluye el simulador?", "No. Es solo el marco; necesitas un simulador Zwift Ready o compatible con Zwift Cog, como el Wahoo KICKR CORE 2."),
              ("¿Para qué estaturas sirve?", "La altura del sillín se ajusta de 60 a 87 cm, así que lo puede usar casi toda la familia. El peso máximo del ciclista es 120 kg."),
-             ("¿Envían el Zwift Ride a otras ciudades?", "Sí. Hacemos envíos a toda Colombia, gratis en compras desde $399.000.")]),
+             ("¿Envían el Zwift Ride a otras ciudades?", "Sí. Hacemos envíos a toda Colombia, gratis en compras desde $399.000.")]),  dict(slug="winner-medellin", marca="Winner", extra_marcas=[], miga="Winner", corto="Pantalonetas de ciclismo.",
+       title="Winner en Medellín · Pantaloneta Deluxe | Veloce",
+       desc="Pantalonetas de ciclismo Winner en Medellín: Deluxe sin costuras con badana italiana para hasta 8 horas, en 15 colores. Tienda en El Poblado.",
+       h1="Winner<br>en Medellín.", og="img/productos/winner-deluxe-negro.jpg",
+       intro="Pantalonetas de ciclismo hechas en Colombia, cómodas para rodadas largas, en nuestra tienda de El Poblado.",
+       cta="Preguntar por Winner", cta_msg="Hola Veloce, me interesan las pantalonetas Winner. ¿Qué tallas y colores tienen?",
+       titulo_prod="Productos Winner.", titulo_det="Cada producto Winner en detalle", sin_prod="",
+       cuerpo="""      <h2>Winner: comodidad para rodar horas</h2>
+      <p>Winner es una marca colombiana de ropa de ciclismo. Su pantaloneta Deluxe sin costuras usa tela de alta compresión y badana italiana pensada para rodadas de hasta 8 horas.</p>
+      <h3>¿Qué talla elijo?</h3>
+      <p>Viene en tallas S a 2XL. Escríbenos con tu estatura y tu peso y te ayudamos a elegir; también puedes medírtela en la tienda.</p>""",
+       porque='        <li><b>Te ayudamos con la talla:</b> te asesoramos según tu estatura y tu peso, o te la mides en la tienda.</li>',
+       faqs=[("¿Dónde comprar pantalonetas Winner en Medellín?", "En Veloce, en el Mall Campestre Drive Inn, El Poblado. También puedes pedirla por WhatsApp al +57 305 245 1204."),
+             ("¿Cuánto dura la badana?", "La badana italiana de la Deluxe está pensada para rodadas de hasta 8 horas."),
+             ("¿Qué colores tienen?", "La Deluxe viene en 15 colores. Escríbenos para confirmar la disponibilidad de tu color y tu talla."),
+             ("¿Envían a otras ciudades?", "Sí. Hacemos envíos a toda Colombia, gratis en compras desde $399.000; por debajo de ese valor el envío cuesta $15.000.")]),
 ]
 
 OUTLET = dict(slug="outlet", marca="Outlet", filtro="outlet", miga="Outlet", corto="Últimas unidades con grandes rebajas.",
