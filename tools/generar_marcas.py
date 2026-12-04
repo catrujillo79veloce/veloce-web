@@ -603,6 +603,8 @@ MARCAS = [
       <p>Ocho funciones en 89 g: llaves Allen de 2,5 a 6 mm, Torx T10 y T25 y destornillador de cruz, con puntas largas anticorrosión. Lo que necesitas para los ajustes en la ruta.</p>
       <h3>V PRO 11: más funciones para ruta y MTB</h3>
       <p>Once funciones en 93 g: suma la llave Allen de 2 y de 8 mm y el Torx T30 a lo que trae la RAP II 8. Si quieres una sola herramienta que lo resuelva casi todo, esta es la opción.</p>
+      <h3>Pocket Torque Drive: el torque exacto</h3>
+      <p>Torquímetro de bolsillo de 2 a 6 Nm con seis puntas y estuche. Si tu bici tiene piezas de carbono, es la forma segura de apretar manubrio, potencia y tija sin dañarlas.</p>
       <h3>Road Caddy: lleva todo bajo el sillín</h3>
       <p>Una bolsa compacta de 71,5 g que se instala con una sola correa de velcro, con cremallera impermeable y apertura amplia. Guarda ahí tu multiherramienta, la cámara de repuesto y los desmontadores.</p>
       <h3>¿Road Caddy o M-Caddy?</h3>
