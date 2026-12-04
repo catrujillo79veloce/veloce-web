@@ -454,7 +454,7 @@ MARCAS = [
              ("¿Envían bicicletas Wilier a otras ciudades?", "Sí. Hacemos envíos a toda Colombia, gratis en compras desde $399.000.")]),
   dict(slug="magene-medellin", marca="Magene", miga="Magene", corto="Ciclocomputadores, potencia y simuladores.",
        title="Magene en Medellín · C706, P715 y simuladores T110 y T200 | Veloce",
-       desc="Magene en Medellín: ciclocomputador C706, pedales P715 y simuladores T110 y T200 para entrenar en casa. Instalación en nuestro taller. El Poblado.",
+       desc="Magene en Medellín: ciclocomputador C706, pedales P715, simuladores T110 y T200 y sensor de pulso H803. Instalación en nuestro taller. El Poblado.",
        h1="Magene<br>en Medellín.", og="img/productos/magene-p715-1.jpg",
        intro="Tecnología para entrenar por potencia: el ciclocomputador C706, los pedales de potencia P715 y los simuladores T110 y T200, en nuestra tienda de El Poblado.",
        cta="Preguntar por Magene", cta_msg="Hola Veloce, me interesan los productos Magene. ¿Qué tienen disponible?",
@@ -465,6 +465,7 @@ MARCAS = [
       <ul>
         <li><b>Un potenciómetro:</b> los pedales P715 miden la potencia de cada pierna por separado y se instalan como cualquier pedal.</li>
         <li><b>Un ciclocomputador:</b> el C706 muestra tus vatios en vivo, guarda tus salidas y te guía con GPS e indicaciones por voz.</li>
+        <li><b>Un sensor de frecuencia cardíaca:</b> el brazalete H803 se usa en el brazo, es más cómodo que una banda de pecho y funciona con ANT+ y Bluetooth.</li>
         <li><b>Un simulador para entrenar en casa:</b> el T110 y el T200 son de transmisión directa, ajustan la resistencia solos y funcionan con Zwift, Rouvy y TrainerRoad.</li>
       </ul>
       <h3>¿T110 o T200?</h3>
