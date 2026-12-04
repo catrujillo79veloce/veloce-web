@@ -590,7 +590,7 @@ MARCAS = [
              ("¿Envían productos XXF a otras ciudades?", "Sí. Hacemos envíos a toda Colombia, gratis en compras desde $399.000.")]),
   dict(slug="lezyne-medellin", marca="Lezyne", miga="Lezyne", corto="Bombas, herramientas y bolsas.",
        title="Lezyne en Medellín · Bombas, herramientas y bolsas | Veloce",
-       desc="Lezyne en Medellín: bomba de piso Macro HV, multiherramientas RAP II 8 y V PRO 11 bolsas Caddy y Pocket Organizer, con precios en pesos.",
+       desc="Lezyne en Medellín: bomba de piso Macro HV, multiherramientas RAP II 8 y V PRO 11, bolsas Caddy y Pocket Organizer, con precios en pesos.",
        h1="Lezyne<br>en Medellín.", og="img/productos/lezyne-macro-hv-1.jpg",
        intro="Bombas resistentes y herramientas compactas para mantener tu bici a punto, en nuestra tienda de El Poblado.",
        cta="Preguntar por Lezyne", cta_msg="Hola Veloce, me interesan los productos Lezyne. ¿Qué tienen disponible?",
