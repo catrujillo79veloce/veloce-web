@@ -669,7 +669,7 @@ MARCAS = [
              ("¿Envían a otras ciudades?", "Sí. Hacemos envíos a toda Colombia, gratis en compras desde $399.000; por debajo de ese valor el envío cuesta $15.000.")]),
   dict(slug="gw-medellin", marca="GW", extra_marcas=[], miga="GW", corto="Bicicletas MTB e infantiles.",
        title="Bicicletas GW en Medellín · MTB e infantiles | Veloce",
-       desc="Bicicletas GW en Medellín: MTB Monkey 29 y Falcon 29 de aluminio, y Joy 20 y Pushbike Elite y Extreme para niños. Tienda en El Poblado.",
+       desc="Bicicletas GW en Medellín: MTB Monkey 29 y Falcon 29, e infantiles Joy 16, Joy 20 y Pushbike Elite y Extreme. Tienda en El Poblado.",
        h1="GW<br>en Medellín.", og="img/productos/gw-joy-20-naranja.jpg",
        intro="Bicicletas de montaña para empezar y bicicletas para los más pequeños de la casa, listas para rodar, en nuestra tienda de El Poblado.",
        cta="Preguntar por GW", cta_msg="Hola Veloce, me interesan las bicicletas GW. ¿Qué tienen disponible?",
@@ -678,12 +678,12 @@ MARCAS = [
       <p>MTB rin 29 con marco de aluminio 6061, 21 velocidades y frenos de disco mecánicos. Una bicicleta de buen precio para quienes empiezan en la montaña o se mueven por la ciudad, en tallas 13, 15, 17 y 19.</p>
       <h2>GW Falcon 29: 24 velocidades y suspensión</h2>
       <p>MTB rin 29 con marco de aluminio, suspensión delantera, 24 velocidades (3x8) y frenos de disco mecánicos, para rodar cómodo en la ciudad y en caminos destapados. En tallas 15, 17 y 19.</p>
-      <h2>GW Joy 20: la primera bici de verdad</h2>
-      <p>Marco de magnesio, frenos de disco y rin de 20 pulgadas. Trae rueditas de entrenamiento, canasta, guardabarros, timbre y protector de cadena, así que sale de la tienda lista para rodar.</p>
+      <h2>GW Joy 16 y Joy 20: la primera bici de verdad</h2>
+      <p>Marco de magnesio y frenos de disco, en rin 16 para niños de 3 a 6 años o en rin 20. Traen rueditas de entrenamiento, canasta, guardabarros, timbre y protector de cadena, así que sale de la tienda lista para rodar.</p>
       <h2>GW Pushbike Elite y Extreme: aprender equilibrio</h2>
       <p>Bicicletas de impulso sin pedales en rin 12 y marco de magnesio. La Extreme, para niños de 2 a 5 años, pesa 3,7 kg; la Elite suma tenedor de magnesio y rines de aluminio, y baja a unos 3 kg. Son la mejor forma de aprender a mantener el equilibrio antes de pasar a los pedales.</p>
       <h3>¿Qué tamaño necesito?</h3>
-      <p>Según la tabla de GW: rin 12 desde 0,85 m de estatura, rin 16 desde 1,00 m, rin 20 desde 1,20 m y rin 24 desde 1,35 m. Si tienes dudas, tráenos al niño o escríbenos con su estatura.</p>
+      <p>Según la tabla de GW: rin 12 desde 0,85 m de estatura, rin 16 de 0,90 a 1,10 m, rin 20 desde 1,20 m y rin 24 desde 1,35 m. Si tienes dudas, tráenos al niño o escríbenos con su estatura.</p>
       <h3>La dejamos lista</h3>
       <p>En nuestro <a href="/taller-de-bicicletas-medellin">taller</a> armamos y ajustamos la bicicleta antes de entregarla.</p>""",
        porque='        <li><b>Te la entregamos armada:</b> la dejamos ajustada y lista para rodar.</li>',
@@ -693,6 +693,7 @@ MARCAS = [
              ("¿Qué diferencia hay entre la Pushbike Elite y la Extreme?", "La Elite tiene tenedor de magnesio, rines, manubrio y tija de aluminio y pesa unos 3 kg. La Extreme tiene tenedor y rines de acero y pesa unos 3,7 kg."),
              ("¿Qué tallas tiene la GW Monkey 29?", "Tallas 13, 15, 17 y 19. Escríbenos con tu estatura y te ayudamos a elegir."),
              ("¿Qué tallas tiene la GW Falcon 29?", "Tallas 15, 17 y 19. Escríbenos con tu estatura y te ayudamos a elegir."),
+             ("¿Para qué edad es la GW Joy 16?", "Para niños y niñas de 3 a 6 años, con estaturas entre 90 cm y 1,10 m. Trae rueditas, canasta, guardabarros y timbre."),
              ("¿Envían a otras ciudades?", "Sí. Hacemos envíos a toda Colombia, gratis en compras desde $399.000.")]),
 ]
 
