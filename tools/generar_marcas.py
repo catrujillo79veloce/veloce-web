@@ -33,7 +33,7 @@ def tarjeta(p):
     if p.get("ref"): badges += '<span class="prod-ref">*Imagen de referencia</span>'
     precio = p.get("precio") or ""
     precio_html = (f'<s>{p["antes"]}</s> ' if p.get("antes") else "") + (precio or "Precio según configuración")
-    colores = f'<p class="prod-res">{len(p["variantes"])} colores disponibles</p>' if p.get("variantes") else ""
+    colores = (f'<p class="prod-res">{len(p["variantes"])} colores disponibles</p>' if len(p["variantes"]) > 1 else f'<p class="prod-res">Color {p["variantes"][0]["color"].lower()}</p>') if p.get("variantes") else ""
     tallas = f'<p class="prod-res">Tallas {p["tallas"][0]} a {p["tallas"][-1]}</p>' if p.get("tallas") else ""
     msg = p.get("wa") or (f"Hola Veloce, me interesa: {nombre}" + (f" ({precio})" if precio else ". ¿Qué configuraciones tienen?"))
     test = (f'<a class="btn btn-test" href="{wa(f"Hola Veloce, quiero agendar un test ride de la {nombre}. ¿Qué días tienen disponibles?")}">Agendar test ride</a>'
@@ -669,7 +669,7 @@ MARCAS = [
              ("¿Envían a otras ciudades?", "Sí. Hacemos envíos a toda Colombia, gratis en compras desde $399.000; por debajo de ese valor el envío cuesta $15.000.")]),
   dict(slug="gw-medellin", marca="GW", extra_marcas=[], miga="GW", corto="Bicicletas MTB e infantiles.",
        title="Bicicletas GW en Medellín · MTB e infantiles | Veloce",
-       desc="Bicicletas GW en Medellín: MTB Monkey 29 y Falcon 29, e infantiles Joy 16, Joy 20 y Pushbike Elite y Extreme. Tienda en El Poblado.",
+       desc="Bicicletas GW en Medellín: MTB Monkey 29, Falcon 29 y Falcon 20, e infantiles Joy 16, Joy 20 y Pushbike. Tienda en El Poblado.",
        h1="GW<br>en Medellín.", og="img/productos/gw-joy-20-naranja.jpg",
        intro="Bicicletas de montaña para empezar y bicicletas para los más pequeños de la casa, listas para rodar, en nuestra tienda de El Poblado.",
        cta="Preguntar por GW", cta_msg="Hola Veloce, me interesan las bicicletas GW. ¿Qué tienen disponible?",
@@ -678,6 +678,8 @@ MARCAS = [
       <p>MTB rin 29 con marco de aluminio 6061, 21 velocidades y frenos de disco mecánicos. Una bicicleta de buen precio para quienes empiezan en la montaña o se mueven por la ciudad, en tallas 13, 15, 17 y 19.</p>
       <h2>GW Falcon 29: 24 velocidades y suspensión</h2>
       <p>MTB rin 29 con marco de aluminio, suspensión delantera, 24 velocidades (3x8) y frenos de disco mecánicos, para rodar cómodo en la ciudad y en caminos destapados. En tallas 15, 17 y 19.</p>
+      <h2>GW Falcon 20: MTB en rin 20</h2>
+      <p>Cuadro de aluminio, suspensión de 80 mm, 8 velocidades y frenos de disco mecánicos, en rin 20 con llantas de 20 x 2.1. Para entrar al mundo del MTB a buen precio.</p>
       <h2>GW Joy 16 y Joy 20: la primera bici de verdad</h2>
       <p>Marco de magnesio y frenos de disco, en rin 16 para niños de 3 a 6 años o en rin 20. Traen rueditas de entrenamiento, canasta, guardabarros, timbre y protector de cadena, así que sale de la tienda lista para rodar.</p>
       <h2>GW Pushbike Elite y Extreme: aprender equilibrio</h2>
