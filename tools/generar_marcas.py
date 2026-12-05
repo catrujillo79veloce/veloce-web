@@ -669,13 +669,15 @@ MARCAS = [
              ("¿Envían a otras ciudades?", "Sí. Hacemos envíos a toda Colombia, gratis en compras desde $399.000; por debajo de ese valor el envío cuesta $15.000.")]),
   dict(slug="gw-medellin", marca="GW", extra_marcas=[], miga="GW", corto="Bicicletas MTB e infantiles.",
        title="Bicicletas GW en Medellín · MTB e infantiles | Veloce",
-       desc="Bicicletas GW en Medellín: MTB Monkey 29 de aluminio con 21 velocidades, Joy 20 y Pushbike Elite y Extreme para niños. Tienda en El Poblado.",
+       desc="Bicicletas GW en Medellín: MTB Monkey 29 y Falcon 29 de aluminio, y Joy 20 y Pushbike Elite y Extreme para niños. Tienda en El Poblado.",
        h1="GW<br>en Medellín.", og="img/productos/gw-joy-20-naranja.jpg",
        intro="Bicicletas de montaña para empezar y bicicletas para los más pequeños de la casa, listas para rodar, en nuestra tienda de El Poblado.",
        cta="Preguntar por GW", cta_msg="Hola Veloce, me interesan las bicicletas GW. ¿Qué tienen disponible?",
        titulo_prod="Bicicletas GW.", titulo_det="Cada bicicleta GW en detalle", sin_prod="",
        cuerpo="""      <h2>GW Monkey 29: para empezar en la montaña</h2>
       <p>MTB rin 29 con marco de aluminio 6061, 21 velocidades y frenos de disco mecánicos. Una bicicleta de buen precio para quienes empiezan en la montaña o se mueven por la ciudad, en tallas 13, 15, 17 y 19.</p>
+      <h2>GW Falcon 29: 24 velocidades y suspensión</h2>
+      <p>MTB rin 29 con marco de aluminio, suspensión delantera, 24 velocidades (3x8) y frenos de disco mecánicos, para rodar cómodo en la ciudad y en caminos destapados. En tallas 15, 17 y 19.</p>
       <h2>GW Joy 20: la primera bici de verdad</h2>
       <p>Marco de magnesio, frenos de disco y rin de 20 pulgadas. Trae rueditas de entrenamiento, canasta, guardabarros, timbre y protector de cadena, así que sale de la tienda lista para rodar.</p>
       <h2>GW Pushbike Elite y Extreme: aprender equilibrio</h2>
@@ -690,6 +692,7 @@ MARCAS = [
              ("¿Qué colores tiene la Joy 20?", "Naranja neón, verde neón, rojo neón, gris dark, fucsia mora, morado uva y azul francés. Escríbenos para confirmar disponibilidad."),
              ("¿Qué diferencia hay entre la Pushbike Elite y la Extreme?", "La Elite tiene tenedor de magnesio, rines, manubrio y tija de aluminio y pesa unos 3 kg. La Extreme tiene tenedor y rines de acero y pesa unos 3,7 kg."),
              ("¿Qué tallas tiene la GW Monkey 29?", "Tallas 13, 15, 17 y 19. Escríbenos con tu estatura y te ayudamos a elegir."),
+             ("¿Qué tallas tiene la GW Falcon 29?", "Tallas 15, 17 y 19. Escríbenos con tu estatura y te ayudamos a elegir."),
              ("¿Envían a otras ciudades?", "Sí. Hacemos envíos a toda Colombia, gratis en compras desde $399.000.")]),
 ]
 
