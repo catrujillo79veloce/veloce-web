@@ -114,7 +114,12 @@ def pagina(m):
            "Casco": "Cascos", "Casco aero": "Cascos aero", "Ciclocomputador": "Ciclocomputadores", "Sensor VC": "Sensores", "Sensor": "Sensores",
            "Simulador": "Simuladores", "Smart bike": "Simuladores", "Marco simulador": "Simuladores", "Potenciómetro": "Potenciómetros"}
     ORDEN = ["Ruta", "Gravel", "Montaña", "Eléctricas", "Infantiles", "Cascos", "Cascos aero"]
-    grupos = {}
+    orden_orig = []
+    for p in prods:
+        k = ETQ.get(p["cat"], p["cat"])
+        if k not in orden_orig: orden_orig.append(k)
+    prods = sorted(prods, key=lambda p: (valor(p.get("precio")) is None, valor(p.get("precio")) or 0))
+    grupos = {k: [] for k in orden_orig}
     for p in prods:
         grupos.setdefault(ETQ.get(p["cat"], p["cat"]), []).append(p)
     if len(grupos) > 1:
