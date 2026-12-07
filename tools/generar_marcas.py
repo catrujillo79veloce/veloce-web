@@ -565,7 +565,7 @@ MARCAS = [
   dict(slug="cascos-abus-medellin", marca="ABUS", miga="Cascos ABUS", corto="Cascos alemanes de ruta y gravel.",
        title="Cascos ABUS en Medellín · AirBreaker y StormChaser | Veloce",
        desc="Cascos ABUS en Medellín con precios en pesos: AirBreaker, StormChaser y Viantor para ruta y gravel. Tallas S, M y L. Tienda en El Poblado. Pide por WhatsApp.",
-       h1="Cascos ABUS<br>en Medellín.", og="img/productos/abus-airbreaker-gris-1.jpg",
+       h1="Cascos ABUS<br>en Medellín.", og="img/productos/abus-airbreaker-morado-1.jpg",
        intro="Cascos de ruta y gravel de la marca alemana ABUS: AirBreaker, StormChaser y Viantor, en nuestra tienda de El Poblado.",
        cta="Pedir mi casco ABUS", cta_msg="Hola Veloce, me interesa un casco ABUS. ¿Qué modelos, colores y tallas tienen?",
        titulo_prod="Cascos ABUS.", titulo_det="Cada casco ABUS en detalle", sin_prod="",
