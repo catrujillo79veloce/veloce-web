@@ -110,11 +110,22 @@ def faqs_precio(prods):
 def pagina(m):
     prods = [p for p in productos if (p.get(m["filtro"]) if m.get("filtro") else (p["marca"] == m["marca"] or p["marca"] in m.get("extra_marcas", [])))]
     m = dict(m, faqs=list(m["faqs"]) + faqs_precio(prods))
-    grid = "".join(tarjeta(p) for p in prods)
+    ETQ = {"Ruta": "Ruta", "Gravel": "Gravel", "MTB": "Montaña", "E-MTB": "Eléctricas", "E-Ruta": "Eléctricas", "Infantil": "Infantiles",
+           "Casco": "Cascos", "Casco aero": "Cascos aero", "Ciclocomputador": "Ciclocomputadores", "Sensor VC": "Sensores", "Sensor": "Sensores",
+           "Simulador": "Simuladores", "Smart bike": "Simuladores", "Marco simulador": "Simuladores", "Potenciómetro": "Potenciómetros"}
+    ORDEN = ["Ruta", "Gravel", "Montaña", "Eléctricas", "Infantiles", "Cascos", "Cascos aero"]
+    grupos = {}
+    for p in prods:
+        grupos.setdefault(ETQ.get(p["cat"], p["cat"]), []).append(p)
+    if len(grupos) > 1:
+        claves = [k for k in ORDEN if k in grupos] + [k for k in grupos if k not in ORDEN]
+        grid_html = "".join(f'<h3 class="grupo-tit">{k}</h3><div class="prod-grid">{"".join(tarjeta(p) for p in grupos[k])}</div>' for k in claves)
+    else:
+        grid_html = f'<div class="prod-grid">{"".join(tarjeta(p) for p in prods)}</div>'
     if prods:
         bloque_prod = f"""<div class="sec-head"><div><div class="tri"><i></i><i></i><i></i></div><h2 class="display">{m["titulo_prod"]}</h2></div>
       <p>Precios en pesos colombianos. Escríbenos por WhatsApp para confirmar disponibilidad, tallas y colores.</p></div>
-    <div class="prod-grid">{grid}</div>"""
+    {grid_html}"""
     else:
         bloque_prod = f"""<div class="sec-head"><div><div class="tri"><i></i><i></i><i></i></div><h2 class="display">{m["titulo_prod"]}</h2></div></div>
     <div class="side-card" style="position:static;max-width:640px"><h3>Cotiza tu {m["marca"]}</h3><p>{m["sin_prod"]}</p>

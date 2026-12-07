@@ -152,6 +152,9 @@
   .f-of.on{background:var(--rojo);border-color:var(--rojo)}
 
   .prod-grid{display:grid;grid-template-columns:repeat(4,1fr);gap:24px}
+  .grupo-tit{font-family:"Barlow Condensed",sans-serif;font-style:italic;font-weight:800;font-size:28px;text-transform:uppercase;color:var(--black);margin:40px 0 18px;padding-bottom:10px;border-bottom:2px solid var(--black);display:flex;align-items:center;gap:12px}
+  .grupo-tit::before{content:"";width:6px;height:22px;background:var(--rojo);border-radius:2px}
+  .grupo-tit:first-of-type{margin-top:8px}
   .prod{display:flex;flex-direction:column;border:1px solid var(--line);background:#fff;transition:box-shadow .2s,transform .2s}
   .prod:hover{box-shadow:0 14px 34px rgba(0,0,0,.08);transform:translateY(-3px)}
   .prod-img{aspect-ratio:1/1;background:#fff;border-bottom:1px solid var(--line);display:grid;place-items:center;overflow:hidden;position:relative}
