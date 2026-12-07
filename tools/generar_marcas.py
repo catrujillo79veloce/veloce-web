@@ -34,7 +34,7 @@ def tarjeta(p):
     precio = p.get("precio") or ""
     precio_html = (f'<s>{p["antes"]}</s> ' if p.get("antes") else "") + (precio or "Precio según configuración")
     colores = (f'<p class="prod-res">{len(p["variantes"])} colores disponibles</p>' if len(p["variantes"]) > 1 else f'<p class="prod-res">Color {p["variantes"][0]["color"].lower()}</p>') if p.get("variantes") else ""
-    tallas = f'<p class="prod-res">Tallas {p["tallas"][0]} a {p["tallas"][-1]}</p>' if p.get("tallas") else ""
+    tallas = (f'<p class="prod-res">Tallas {p["tallas"][0]} a {p["tallas"][-1]}</p>' if len(p["tallas"]) > 1 else '<p class="prod-res">Talla única</p>') if p.get("tallas") else ""
     msg = p.get("wa") or (f"Hola Veloce, me interesa: {nombre}" + (f" ({precio})" if precio else ". ¿Qué configuraciones tienen?"))
     test = (f'<a class="btn btn-test" href="{wa(f"Hola Veloce, quiero agendar un test ride de la {nombre}. ¿Qué días tienen disponibles?")}">Agendar test ride</a>'
             if p.get("test") else "")
