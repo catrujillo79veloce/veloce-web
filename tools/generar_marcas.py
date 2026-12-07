@@ -113,15 +113,19 @@ def pagina(m):
     ETQ = {"Ruta": "Ruta", "Gravel": "Gravel", "MTB": "Montaña", "E-MTB": "Eléctricas", "E-Ruta": "Eléctricas", "Infantil": "Infantiles",
            "Casco": "Cascos", "Casco aero": "Cascos aero", "Ciclocomputador": "Ciclocomputadores", "Sensor VC": "Sensores", "Sensor": "Sensores",
            "Simulador": "Simuladores", "Smart bike": "Simuladores", "Marco simulador": "Simuladores", "Potenciómetro": "Potenciómetros"}
-    ORDEN = ["Ruta", "Gravel", "Montaña", "Eléctricas", "Infantiles", "Cascos", "Cascos aero"]
+    ORDEN = ["Ruta", "Gravel", "Montaña", "Eléctricas", "Infantiles", "Cascos", "Cascos aero", "Zapatillas de ruta", "Zapatillas de montaña"]
+    def gk(p):
+        if p["cat"] == "Zapatillas":
+            return "Zapatillas de montaña" if p["nombre"].upper().startswith("MTB") else "Zapatillas de ruta"
+        return ETQ.get(p["cat"], p["cat"])
     orden_orig = []
     for p in prods:
-        k = ETQ.get(p["cat"], p["cat"])
+        k = gk(p)
         if k not in orden_orig: orden_orig.append(k)
     prods = sorted(prods, key=lambda p: (valor(p.get("precio")) is None, valor(p.get("precio")) or 0))
     grupos = {k: [] for k in orden_orig}
     for p in prods:
-        grupos.setdefault(ETQ.get(p["cat"], p["cat"]), []).append(p)
+        grupos.setdefault(gk(p), []).append(p)
     if len(grupos) > 1:
         claves = [k for k in ORDEN if k in grupos] + [k for k in grupos if k not in ORDEN]
         grid_html = "".join(f'<h3 class="grupo-tit">{k}</h3><div class="prod-grid">{"".join(tarjeta(p) for p in grupos[k])}</div>' for k in claves)
