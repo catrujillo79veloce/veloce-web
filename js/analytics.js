@@ -28,6 +28,7 @@ document.addEventListener('click', function (e) {
     } else {
       origen = 'otro';
     }
+    if (!producto && location.pathname.indexOf('/producto/') === 0) { var h = document.querySelector('h1'); producto = h ? h.textContent.trim() : ''; if (origen === 'otro') origen = 'pagina_producto'; }
     gtag('event', 'generate_lead', {
       metodo: 'whatsapp',
       producto: (marca + ' ' + producto).trim() || '(sin producto)',
@@ -35,6 +36,20 @@ document.addEventListener('click', function (e) {
       origen: origen,
       pagina: location.pathname
     });
+    return;
+  }
+  /* Clics a Llamar y a Cómo llegar (Google Maps / Waze) */
+  var t = e.target.closest && e.target.closest('a[href^="tel:"], a[href*="google.com/maps"], a[href*="maps.app"], a[href*="waze.com"]');
+  if (t) {
+    var esTel = t.getAttribute('href').indexOf('tel:') === 0;
+    var pr = t.closest('.prod, .m-box, .pp');
+    var nom = pr ? ((((pr.querySelector('.prod-brand') || {}).textContent || '').split('·')[0] + ' ' + ((pr.querySelector('.prod-name, h1, h3') || {}).textContent || '')).trim()) : '';
+    gtag('event', esTel ? 'llamar' : 'como_llegar', {
+      metodo: esTel ? 'llamada' : 'mapa',
+      producto: nom || (document.querySelector('.pp h1') ? document.querySelector('.pp h1').textContent.trim() : '(sin producto)'),
+      pagina: location.pathname
+    });
+    if (esTel) gtag('event', 'generate_lead', { metodo: 'llamada', pagina: location.pathname });
     return;
   }
   var det = e.target.closest && e.target.closest('.prod-more');
