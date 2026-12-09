@@ -47,7 +47,7 @@ def tarjeta(p):
         {f'<p class="prod-res">{p["resumen"]}</p>' if p.get("resumen") else ""}{colores}{tallas}
         <div class="prod-price {'' if precio else 'consultar'}"{bf}>{precio_html}</div>
         <a class="prod-more" href="{url_prod(p)}">Ver detalles</a>
-        <a class="btn btn-solid" href="{wa(msg)}">{'Lo quiero' if precio else 'Cotizar'} · WhatsApp</a>
+        <a class="btn btn-solid" href="{wa(msg)}">{'Comprar por WhatsApp' if precio else 'Cotizar por WhatsApp'}</a>
         {test}
       </div></article>"""
 

@@ -59,7 +59,17 @@
 
 <!-- HERO -->
 <section class="hero hero-slider" id="inicio" aria-roledescription="carousel" aria-label="Destacados Veloce">
-  <article class="slide on" aria-roledescription="slide">
+  <article class="slide pslide on slide-nav" style="--bg:#ffffff" aria-roledescription="slide">
+    <div class="slide-media"><img src="img/navidad-regalos.jpg" alt="Regalos de Navidad para ciclistas: bicicleta GW Joy 20, casco Kask, zapatillas Sidi y gafas KOO"></div>
+    <div class="hero-content">
+      <div class="tri on-dark"><i></i><i></i><i></i></div>
+      <span class="slide-tag">🎄 Navidad Veloce</span>
+      <div class="display slide-title">Regala<br>ciclismo.</div>
+      <p>Bicis para niños desde $259.000, cascos, gafas, zapatillas y más. Paga a cuotas con tu tarjeta de crédito y te entregamos las bicis armadas.</p>
+      <div class="hero-ctas"><a class="btn btn-light" href="#navidad">Ver regalos</a><a class="btn btn-ghost" href="https://wa.me/573052451204?text=Hola%20Veloce%2C%20busco%20un%20regalo%20de%20Navidad%20para%20un%20ciclista">Pedir por WhatsApp</a></div>
+    </div>
+  </article>
+  <article class="slide" aria-roledescription="slide" aria-hidden="true">
   <img class="hero-img" src="img/hero-colnago.jpg" alt="Bicicleta Colnago V5Rs en la tienda de bicicletas Veloce, Medellín">
   <div class="hero-content">
     <div class="tri on-dark"><i></i><i></i><i></i></div>
@@ -78,7 +88,7 @@
       <span class="slide-tag">Pinarello · Treviso, Italia</span>
       <div class="display slide-title">Pinarello F7.<br>$10 millones menos.</div>
       <p>Carbono T900 y Shimano Ultegra Di2. Antes $34.900.000, ahora $24.900.000, con bike fit Retül gratis.</p>
-      <div class="hero-ctas"><a class="btn btn-light" href="/pinarello-medellin">Ver Pinarello</a><a class="btn btn-ghost" href="https://wa.me/573052451204?text=Hola%20Veloce%2C%20me%20interesa%20la%20Pinarello%20F7%20Ultegra%20Di2%20%28%2424.900.000%29">Lo quiero · WhatsApp</a></div>
+      <div class="hero-ctas"><a class="btn btn-light" href="/pinarello-medellin">Ver Pinarello</a><a class="btn btn-ghost" href="https://wa.me/573052451204?text=Hola%20Veloce%2C%20me%20interesa%20la%20Pinarello%20F7%20Ultegra%20Di2%20%28%2424.900.000%29">Comprar por WhatsApp</a></div>
     </div>
   </article>
   <article class="slide pslide" style="--bg:#ffffff" aria-roledescription="slide" aria-hidden="true">
@@ -127,6 +137,17 @@
 </section>
 
 <!-- CATEGORÍAS -->
+<section class="dest navidad" id="navidad" hidden>
+  <div class="wrap">
+    <div class="dest-head">
+      <div><span class="nav-tag">🎄 Navidad Veloce</span><h2 class="display">Regalos para<br>los que ruedan.</h2>
+        <p class="outlet-sub">Paga a cuotas con tu tarjeta de crédito. Recógelo en la tienda o te lo enviamos, y las bicis te las entregamos armadas.</p></div>
+      <a class="btn btn-solid" href="https://wa.me/573052451204?text=Hola%20Veloce%2C%20busco%20un%20regalo%20de%20Navidad%20para%20un%20ciclista">Te ayudamos a elegir</a>
+    </div>
+    <div id="nav-grupos"></div>
+  </div>
+</section>
+
 <section class="atajos" id="categorias" aria-label="Categorías">
   <div class="wrap">
     <h2 class="atajos-t">¿Qué estás buscando?</h2>
@@ -162,7 +183,7 @@
     <div><strong>Distribuidor oficial</strong>Colnago, Pinarello, Wilier, Orbea y Chapter 2</div>
     <div><strong>Bike fit Retül</strong>Medición 3D para cualquier ciclista y cualquier bici</div>
     <div><strong>Envío gratis</strong>A toda Colombia desde $399.000</div>
-    <div><strong>Paga como quieras</strong>Efectivo, transferencia y tarjetas crédito o débito</div>
+    <div><strong>Paga como quieras</strong>Efectivo, transferencia, débito o a cuotas con tu tarjeta de crédito</div>
   </div>
 </div>
 
@@ -1223,7 +1244,7 @@
         ${p.variantes?`<div class="sw-row">${p.variantes.map((v,k)=>`<button class="sw ${k?"":"on"}" title="${v.color}" style="background:${v.hex}" data-i="${i}" data-k="${k}"></button>`).join("")}</div>`:""}
         <div class="prod-price ${p.precio?"":"consultar"}">${p.antes?`<s>${p.antes}</s> `:""}${p.precio||"Precio según configuración"}</div>${p.bfOn?BF_NOTA:""}${p.fit?`<div class="prod-fitline">Incluye bike fit Retül gratis</div>`:""}
         ${p.desc?`<button class="prod-more" data-i="${i}">Ver detalles</button>`:""}
-        <a class="btn btn-solid" href="https://wa.me/${WA}?text=${msg}">${p.precio?"Lo quiero":"Cotizar"} · WhatsApp</a>
+        <a class="btn btn-solid" href="https://wa.me/${WA}?text=${msg}">${p.precio?"Comprar por WhatsApp":"Cotizar por WhatsApp"}</a>
         ${p.test?`<a class="btn btn-test" href="https://wa.me/${WA}?text=${encodeURIComponent(`Hola Veloce, quiero agendar un test ride de la ${p.marca} ${p.nombre}. ¿Qué días tienen disponibles?`)}">Agendar test ride</a>`:""}
       </div></article>`;
   }).join("");
@@ -1299,10 +1320,20 @@
       return `<article class="dcard"><a class="dcard-img" href="${urlP(p)}"><img src="${p.foto}" alt="${p.marca} ${p.nombre}" loading="lazy">${p.antes?`<span class="prod-oferta">${p.outlet?"Outlet":p.bfOn?"Black Friday":"Oferta"}</span>`:""}<span class="prod-cat">${p.cat}</span></a>
         <div class="dcard-body"><div class="prod-brand">${p.marca}</div><a class="prod-name" href="${urlP(p)}">${p.nombre}</a>
         <div class="prod-price">${p.antes?`<s>${p.antes}</s> `:""}${p.precio}</div>${p.bfOn?BF_NOTA:""}${p.fit?`<div class="dcard-fit">+ Bike fit Retül gratis</div>`:""}
-        <a class="btn btn-solid" href="https://wa.me/${WA}?text=${msg}">Lo quiero · WhatsApp</a></div></article>`};
+        <a class="btn btn-solid" href="https://wa.me/${WA}?text=${msg}">Comprar por WhatsApp</a></div></article>`};
     drow.innerHTML=dest.map(dcard).join("");
     const orow=document.getElementById("outlet-row"),osec=document.getElementById("outlet"),ol=lista.filter(p=>p.outlet);
-    if(orow&&ol.length)orow.innerHTML=ol.map(dcard).join("");else if(osec)osec.remove();}
+    if(orow&&ol.length)orow.innerHTML=ol.map(dcard).join("");else if(osec)osec.remove();
+    const NAV_ON=/[?&]navidad=1/.test(location.search)||Date.now()<Date.parse("2026-12-25T00:00:00-05:00");
+    const nsec=document.getElementById("navidad"),ng=document.getElementById("nav-grupos");
+    if(nsec&&ng&&NAV_ON){const v=p=>valor(p)||0, ok=p=>p.precio&&p.foto&&!p.outlet;
+      const G=[["Bicis para niños",lista.filter(p=>ok(p)&&p.cat==="Infantil").sort((a,b)=>v(a)-v(b))],
+        ["Regalos hasta $500.000",lista.filter(p=>ok(p)&&p.cat!=="Infantil"&&v(p)>0&&v(p)<=500000).sort((a,b)=>v(b)-v(a))],
+        ["Para el ciclista exigente",lista.filter(p=>ok(p)&&/^(Casco|Casco aero|Gafas|Zapatillas|Ciclocomputador|Potenciómetro|Pedales|Sillines)$/.test(p.cat)&&v(p)>500000&&v(p)<=3000000).sort((a,b)=>v(a)-v(b))]].filter(g=>g[1].length);
+      ng.innerHTML=G.map(([t,l])=>`<h3 class="nav-sub">${t}</h3><div class="dest-row">${l.slice(0,12).map(dcard).join("")}</div>`).join("");
+      nsec.hidden=false;}
+    else if(nsec)nsec.remove();
+    if(!NAV_ON){const sn=document.querySelector(".slide-nav");if(sn){const nx=sn.nextElementSibling;sn.remove();if(nx){nx.classList.add("on");nx.removeAttribute("aria-hidden")}}}}
   try{const num=t=>{const n=parseInt((t||"").replace(/\D/g,""),10);return isNaN(n)?null:n};
     const conPrecio=lista.filter(p=>p.marca!=="Marca"&&num(p.normal||p.precio)!==null);
     const ld={"@context":"https://schema.org","@type":"ItemList","name":"Productos Veloce","itemListElement":conPrecio.map((p,k)=>{
@@ -1327,7 +1358,7 @@
         ${p.tallas?`<div class="m-opt"><h4>${p.cat==="Sillines"?"Ancho":"Talla"}${p.cat==="Zapatillas"?" (EU)":""}</h4><div class="t-row">${p.tallas.map(t=>`<button class="t-btn" data-t="${t}">${t}</button>`).join("")}</div></div>`:""}
         ${p.guia?`<details class="m-guia"><summary>Guía de tallas</summary><div class="g-wrap"><table><thead><tr><th></th>${p.guia.cols.map(c=>`<th>${c}</th>`).join("")}</tr></thead><tbody>${p.guia.filas.map(f=>`<tr${f[0].startsWith("Estatura")?' class="g-alt"':""}><th>${f[0]}</th>${f.slice(1).map(v=>`<td>${v}</td>`).join("")}</tr>`).join("")}</tbody></table></div>${p.guia.nota?`<p class="g-nota">${p.guia.nota}</p>`:""}</details>`:""}
         <ul>${(p.specs||[]).map(x=>`<li>${x}</li>`).join("")}${p.fit?`<li><b style="color:#1e9be0">Incluye bike fit Retül GRATIS</b></li>`:""}</ul>
-        <div class="m-ctas"><a class="btn btn-solid" id="m-wa" href="https://wa.me/${WA}?text=${msg}">${p.precio?"Lo quiero · WhatsApp":"Cotizar mi configuración"}</a>${p.test?`<a class="btn btn-test" href="https://wa.me/${WA}?text=${encodeURIComponent(`Hola Veloce, quiero agendar un test ride de la ${p.marca} ${p.nombre}. ¿Qué días tienen disponibles?`)}">Agendar test ride</a>`:""}</div>${p.test?`<p class="m-test">🚵 Tenemos esta bici disponible para test ride. Agenda tu prueba, ven a montarla y llévate una nueva.</p>`:""}<p style="margin-top:18px"><a class="prod-more" href="${urlP(p)}">Ver página completa del producto</a></p></div>`;
+        <div class="m-ctas"><a class="btn btn-solid" id="m-wa" href="https://wa.me/${WA}?text=${msg}">${p.precio?"Comprar por WhatsApp":"Cotizar mi configuración"}</a>${p.test?`<a class="btn btn-test" href="https://wa.me/${WA}?text=${encodeURIComponent(`Hola Veloce, quiero agendar un test ride de la ${p.marca} ${p.nombre}. ¿Qué días tienen disponibles?`)}">Agendar test ride</a>`:""}</div><p class="pago-nota">💳 Paga a cuotas con tu tarjeta de crédito · 🏬 Recógelo en la tienda o te lo enviamos</p>${p.test?`<p class="m-test">🚵 Tenemos esta bici disponible para test ride. Agenda tu prueba, ven a montarla y llévate una nueva.</p>`:""}<p style="margin-top:18px"><a class="prod-more" href="${urlP(p)}">Ver página completa del producto</a></p></div>`;
     function bindThumbs(){modal.querySelectorAll(".m-thumbs img").forEach(t=>t.onclick=()=>{document.getElementById("m-main").src=t.dataset.f;modal.querySelectorAll(".m-thumbs img").forEach(x=>x.classList.remove("on"));t.classList.add("on")});}
     bindThumbs();
     function updWA(){ if(!p.variantes&&!p.tallas) return;

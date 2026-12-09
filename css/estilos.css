@@ -619,3 +619,10 @@ a.prod-more{display:inline-block}
   .bf-franja.bf-mini .bf-btn{padding:6px 8px;font-size:10px;flex:none;white-space:nowrap}
   .bf-franja.bf-mini .bf-btn2{display:none}
 }
+
+.navidad{background:linear-gradient(180deg,#fbf4ee,#f3f1ec)}
+.nav-tag{display:inline-block;background:#1f6b3a;color:#fff;font-weight:800;font-size:13px;letter-spacing:.12em;text-transform:uppercase;padding:7px 14px;border-radius:999px}
+.nav-sub{font-family:"Barlow Condensed",sans-serif;font-style:italic;font-weight:800;font-size:26px;text-transform:uppercase;margin:34px 0 14px;display:flex;align-items:center;gap:10px}
+.nav-sub::before{content:"";width:6px;height:20px;background:var(--rojo);border-radius:2px}
+.pago-nota{font-size:14px;color:#5a564f;margin:12px 0 0}
+.navidad .outlet-sub{color:#5a564f}

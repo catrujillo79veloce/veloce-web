@@ -25,7 +25,7 @@ PAGINAS = [
     "wa": "Hola Veloce, quiero comprar y tengo una pregunta",
     "cuerpo": f"""      <h2>Paso a paso</h2>
       <ol>
-        <li>Elige el producto en bicicletasveloce.com y toca <b>“Lo quiero · WhatsApp”</b>.</li>
+        <li>Elige el producto en bicicletasveloce.com y toca <b>“Comprar por WhatsApp”</b>.</li>
         <li>Te confirmamos disponibilidad, talla y color, y te asesoramos si tienes dudas.</li>
         <li>Te enviamos el resumen del pedido con el precio final, el costo de envío si aplica y los datos para pagar.</li>
         <li>Haces el pago por el medio que prefieras.</li>
