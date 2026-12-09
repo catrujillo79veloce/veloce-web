@@ -45,7 +45,7 @@
     header.insertAdjacentElement("afterend", f);
     // La franja se queda fija debajo del menú al bajar por la página, en versión compacta.
     function fijar() { f.style.top = header.offsetHeight + "px"; }
-    function compacta() { var m = window.scrollY > 260; if (m !== f.classList.contains("bf-mini")) f.classList.toggle("bf-mini", m); }
+    function compacta() { var y = window.scrollY, ya = f.classList.contains("bf-mini"); var m = ya ? y > 80 : y > 300; if (m !== ya) f.classList.toggle("bf-mini", m); }
     fijar(); compacta();
     window.addEventListener("resize", fijar);
     window.addEventListener("scroll", compacta, { passive: true });
@@ -109,7 +109,7 @@
       '<a class="bf-btn bf-btn2" href="https://wa.me/' + WA + "?text=" + msg + '">Pedir por WhatsApp</a>' +
       "</div>";
     function fijar() { f.style.top = header.offsetHeight + "px"; }
-    function compacta() { var m = window.scrollY > 260; if (m !== f.classList.contains("bf-mini")) f.classList.toggle("bf-mini", m); }
+    function compacta() { var y = window.scrollY, ya = f.classList.contains("bf-mini"); var m = ya ? y > 80 : y > 300; if (m !== ya) f.classList.toggle("bf-mini", m); }
     fijar(); compacta();
     window.addEventListener("resize", fijar);
     window.addEventListener("scroll", compacta, { passive: true });

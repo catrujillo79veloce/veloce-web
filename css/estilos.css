@@ -603,7 +603,7 @@ a.prod-more{display:inline-block}
 @media(min-width:1001px) and (max-width:1260px){.menu{gap:18px;font-size:13px}}
 
 /* Franja de Black Friday fija debajo del menú */
-.bf-franja{position:sticky;top:75px;z-index:49}
+.bf-franja{position:sticky;top:75px;z-index:49;overflow-anchor:none}
 .bf-franja.bf-mini .bf-in{padding-top:6px;padding-bottom:6px}
 .bf-franja.bf-mini .bf-txt span{display:none}
 .bf-franja.bf-mini .bf-txt strong{font-size:22px}
