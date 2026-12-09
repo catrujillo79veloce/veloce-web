@@ -181,10 +181,10 @@ def pagina(p):
       <div class="m-info">
         <div class="prod-brand">{p["marca"]} · {p["cat"]}</div>
         <h1 class="display">{nombre}</h1>
-        <div class="prod-price {'' if precio else 'consultar'}"{bf_attr(p)}>{precio_html}</div>{FITBOX if p.get("fit") else ""}
-        <p>{p.get("desc") or p.get("resumen", "")}</p>
-        {colores}{tallas}{guia_html(p)}
+        <div class="prod-price {'' if precio else 'consultar'}"{bf_attr(p)}>{precio_html}</div>
+        {colores}{tallas}{guia_html(p)}{FITBOX if p.get("fit") else ""}
         <div class="m-ctas"><a class="btn btn-solid" id="m-wa" href="{wa(msg)}">{'Comprar por WhatsApp' if precio else 'Cotizar mi configuración'}</a>{test_btn}</div><p class="pago-nota">💳 Paga a cuotas con tu tarjeta de crédito · 🏬 Recógelo en la tienda o te lo enviamos</p>{test_txt}
+        <p class="pp-desc">{p.get("desc") or p.get("resumen", "")}</p>
       </div>
     </div>
   </div>

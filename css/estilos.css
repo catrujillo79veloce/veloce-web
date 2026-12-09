@@ -637,3 +637,4 @@ a.prod-more{display:inline-block}
 .nav-franja.bf-mini .nav-dias b{font-size:22px;padding:2px 6px}
 .nav-franja.bf-mini .nav-dias i{display:none}
 @media (max-width:700px){.nav-dias b{font-size:24px;padding:3px 7px}.nav-dias i{font-size:9px}.nav-franja.bf-mini .bf-btn2{display:none}.nav-franja .bf-btn2{display:none}}
+.pp-desc{margin-top:20px}
