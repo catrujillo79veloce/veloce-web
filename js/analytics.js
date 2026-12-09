@@ -2,7 +2,16 @@
 window.dataLayer = window.dataLayer || [];
 function gtag(){dataLayer.push(arguments);}
 gtag('js', new Date());
-gtag('config', 'G-BCTKZM82SJ');
+/* Tráfico interno: abrir la web una vez con ?interno=1 marca ese celular/computador
+   como del equipo Veloce (no cuenta en los reportes). ?interno=0 lo desmarca. */
+var interno = false;
+try {
+  var q = location.search;
+  if (/[?&]interno=1/.test(q)) localStorage.setItem('veloce_interno', '1');
+  if (/[?&]interno=0/.test(q)) localStorage.removeItem('veloce_interno');
+  interno = localStorage.getItem('veloce_interno') === '1';
+} catch (e) {}
+gtag('config', 'G-BCTKZM82SJ', interno ? { traffic_type: 'internal' } : {});
 gtag('config', 'AW-11029871865'); /* Google Ads */
 
 /* Mide cada clic a WhatsApp con el producto o la sección de donde viene */
