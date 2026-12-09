@@ -626,3 +626,14 @@ a.prod-more{display:inline-block}
 .nav-sub::before{content:"";width:6px;height:20px;background:var(--rojo);border-radius:2px}
 .pago-nota{font-size:14px;color:#5a564f;margin:12px 0 0}
 .navidad .outlet-sub{color:#5a564f}
+/* Franja de Navidad */
+.nav-franja{background:#14532d;border-bottom:3px solid var(--rojo)}
+.nav-franja .bf-txt span{color:#e3efe6}
+.nav-dias{display:flex;align-items:center;gap:8px}
+.nav-dias b{font-family:"Barlow Condensed",sans-serif;font-weight:900;font-size:38px;line-height:1;background:var(--rojo);padding:4px 10px}
+.nav-dias i{font-style:normal;font-size:11px;line-height:1.2;text-transform:uppercase;letter-spacing:.08em;color:#e3efe6}
+.nav-franja .bf-btn{color:#14532d}.nav-franja .bf-btn2{color:#fff}
+.nav-franja .bf-btn:hover{color:#fff}
+.nav-franja.bf-mini .nav-dias b{font-size:22px;padding:2px 6px}
+.nav-franja.bf-mini .nav-dias i{display:none}
+@media (max-width:700px){.nav-dias b{font-size:24px;padding:3px 7px}.nav-dias i{font-size:9px}.nav-franja.bf-mini .bf-btn2{display:none}.nav-franja .bf-btn2{display:none}}

@@ -84,3 +84,35 @@
   var espera = INICIO_EXPECTATIVA - Date.now();
   if (espera > 0 && espera < 12 * 3600 * 1000) setTimeout(montar, espera + 500);
 })();
+
+/* Franja de Navidad Veloce: fija debajo del menú en todas las páginas hasta el 24 de diciembre. */
+(function () {
+  var FIN = new Date("2026-12-25T00:00:00-05:00").getTime();
+  var prueba = /[?&]navidad=1/.test(location.search);
+  if (!prueba && Date.now() >= FIN) return;
+  var WA = "573052451204";
+  function montar() {
+    var header = document.querySelector("header");
+    if (!header || document.getElementById("bf-franja") || document.getElementById("nav-franja")) return;
+    var f = document.createElement("div");
+    f.id = "nav-franja";
+    f.className = "bf-franja nav-franja";
+    header.insertAdjacentElement("afterend", f);
+    var enHome = location.pathname === "/" || /index\.html$/.test(location.pathname);
+    var dias = Math.max(0, Math.ceil((new Date("2026-12-24T00:00:00-05:00").getTime() - Date.now()) / 86400000));
+    var msg = encodeURIComponent("Hola Veloce, busco un regalo de Navidad para un ciclista");
+    f.innerHTML =
+      '<div class="bf-in">' +
+      '<div class="bf-txt"><strong>🎄 Navidad Veloce</strong><span>Bicis para niños desde $259.000 y regalos para ciclistas · Paga a cuotas con tu tarjeta de crédito · Las bicis te las entregamos armadas</span></div>' +
+      (dias > 0 ? '<div class="nav-dias"><b>' + dias + '</b><i>' + (dias === 1 ? "día" : "días") + '<br>para Navidad</i></div>' : '') +
+      '<a class="bf-btn" href="' + (enHome ? "#navidad" : "/#navidad") + '">Ver regalos</a>' +
+      '<a class="bf-btn bf-btn2" href="https://wa.me/' + WA + "?text=" + msg + '">Pedir por WhatsApp</a>' +
+      "</div>";
+    function fijar() { f.style.top = header.offsetHeight + "px"; }
+    function compacta() { var m = window.scrollY > 260; if (m !== f.classList.contains("bf-mini")) f.classList.toggle("bf-mini", m); }
+    fijar(); compacta();
+    window.addEventListener("resize", fijar);
+    window.addEventListener("scroll", compacta, { passive: true });
+  }
+  if (document.readyState === "loading") document.addEventListener("DOMContentLoaded", montar); else montar();
+})();
