@@ -114,7 +114,8 @@ def pagina(p):
         tallas = f'<div class="m-opt"><h4>{tit_t}{" (EU)" if p["cat"] == "Zapatillas" else ""}</h4><div class="t-row">{tb}</div>{nota_t}</div>'
     specs = "".join(f"<li>{x}</li>" for x in p.get("specs") or [])
     if p.get("fit"): specs += '<li><b style="color:#1e9be0">Incluye bike fit Retül GRATIS</b></li>'
-    precio_html = (f"<s>{antes}</s> " if antes else "") + (precio or "Precio según configuración")
+    v0p = (p.get("variantes") or [{}])[0].get("precio")
+    precio_html = (f"<s>{antes}</s> " if antes else "") + (v0p or precio or "Precio según configuración")
     test_btn = f'<a class="btn btn-test" href="{wa(test_msg)}">Agendar test ride</a>' if p.get("test") else ""
     test_txt = '<p class="m-test">🚵 Tenemos esta bici disponible para test ride. Agenda tu prueba, ven a montarla y llévate una nueva.</p>' if p.get("test") else ""
     ref = '<p class="m-ref">*Imagen de referencia</p>' if p.get("ref") else ""
@@ -142,7 +143,7 @@ def pagina(p):
   </div>
 </section>"""
 
-    datos_js = json.dumps({"nombre": nombre, "variantes": [{"color": v["color"], "fotos": ["/" + f for f in v["fotos"]]} for v in p.get("variantes") or []],
+    datos_js = json.dumps({"nombre": nombre, "variantes": [{"color": v["color"], "precio": v.get("precio", ""), "fotos": ["/" + f for f in v["fotos"]]} for v in p.get("variantes") or []],
                            "wa": "573052451204"}, ensure_ascii=False)
 
     return f"""<!DOCTYPE html>
@@ -224,7 +225,7 @@ def pagina(p):
     document.getElementById('m-wa').href='https://wa.me/'+P.wa+'?text='+encodeURIComponent(txt); }}
   document.querySelectorAll('.pp .sw').forEach(function(b){{b.onclick=function(){{ vk=+b.dataset.k; var f=P.variantes[vk].fotos;
     document.querySelectorAll('.pp .sw').forEach(function(x){{x.classList.toggle('on',x===b)}});
-    document.getElementById('pp-color').textContent=P.variantes[vk].color; main.src=f[0];
+    document.getElementById('pp-color').textContent=P.variantes[vk].color; main.src=f[0]; if(P.variantes[vk].precio){{var pe=document.querySelector('.pp .prod-price'); if(pe) pe.textContent=P.variantes[vk].precio;}}
     box.innerHTML=f.map(function(x,j){{return '<img src="'+x+'" data-f="'+x+'" class="'+(j?'':'on')+'" alt="'+P.nombre+' color '+P.variantes[vk].color.toLowerCase()+', foto '+(j+1)+'">'}}).join(''); thumbs(); updWA(); }}}});
   document.querySelectorAll('.pp .t-btn').forEach(function(b){{b.onclick=function(){{ talla=b.dataset.t; document.querySelectorAll('.pp .t-btn').forEach(function(x){{x.classList.toggle('on',x===b)}}); updWA(); }}}});
   thumbs();

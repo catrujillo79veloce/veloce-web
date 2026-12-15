@@ -128,14 +128,14 @@
 </a>
 <script>
 (function(){
-  var P={"nombre": "Sidi MTB Speed", "variantes": [{"color": "Negro", "fotos": ["/img/productos/sidi-speed-negro-2.jpg", "/img/productos/sidi-speed-negro-1.jpg"]}, {"color": "Blanco / Negro", "fotos": ["/img/productos/sidi-speed-blanco-2.jpg", "/img/productos/sidi-speed-blanco-1.jpg"]}], "wa": "573052451204"}, vk=0, talla=null, main=document.getElementById('m-main'), box=document.querySelector('.m-thumbs');
+  var P={"nombre": "Sidi MTB Speed", "variantes": [{"color": "Negro", "precio": "", "fotos": ["/img/productos/sidi-speed-negro-2.jpg", "/img/productos/sidi-speed-negro-1.jpg"]}, {"color": "Blanco / Negro", "precio": "", "fotos": ["/img/productos/sidi-speed-blanco-2.jpg", "/img/productos/sidi-speed-blanco-1.jpg"]}], "wa": "573052451204"}, vk=0, talla=null, main=document.getElementById('m-main'), box=document.querySelector('.m-thumbs');
   function thumbs(){box.querySelectorAll('img').forEach(function(t){t.onclick=function(){main.src=t.dataset.f;box.querySelectorAll('img').forEach(function(x){x.classList.remove('on')});t.classList.add('on')}})}
   function updWA(){ if(!P.variantes.length&&!talla) return;
     var txt='Hola Veloce, me interesa: '+P.nombre+(P.variantes.length?' · color '+P.variantes[vk].color:'')+(talla?' · talla '+talla:'')+'. ¿Está disponible?';
     document.getElementById('m-wa').href='https://wa.me/'+P.wa+'?text='+encodeURIComponent(txt); }
   document.querySelectorAll('.pp .sw').forEach(function(b){b.onclick=function(){ vk=+b.dataset.k; var f=P.variantes[vk].fotos;
     document.querySelectorAll('.pp .sw').forEach(function(x){x.classList.toggle('on',x===b)});
-    document.getElementById('pp-color').textContent=P.variantes[vk].color; main.src=f[0];
+    document.getElementById('pp-color').textContent=P.variantes[vk].color; main.src=f[0]; if(P.variantes[vk].precio){var pe=document.querySelector('.pp .prod-price'); if(pe) pe.textContent=P.variantes[vk].precio;}
     box.innerHTML=f.map(function(x,j){return '<img src="'+x+'" data-f="'+x+'" class="'+(j?'':'on')+'" alt="'+P.nombre+' color '+P.variantes[vk].color.toLowerCase()+', foto '+(j+1)+'">'}).join(''); thumbs(); updWA(); }});
   document.querySelectorAll('.pp .t-btn').forEach(function(b){b.onclick=function(){ talla=b.dataset.t; document.querySelectorAll('.pp .t-btn').forEach(function(x){x.classList.toggle('on',x===b)}); updWA(); }});
   thumbs();
