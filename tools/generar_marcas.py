@@ -687,6 +687,24 @@ MARCAS = [
              ("¿Qué colores tienen?", "La Deluxe viene en 15 colores. Escríbenos para confirmar la disponibilidad de tu color y tu talla."),
              ("¿Para qué edad es la Pushbike Extreme 12?", "Para niños y niñas de 2 a 5 años. Viene en naranja, azul índigo, verde limón, lila y rojo cereza."),
              ("¿Envían a otras ciudades?", "Sí. Hacemos envíos a toda Colombia, gratis en compras desde $399.000; por debajo de ese valor el envío cuesta $15.000.")]),
+  dict(slug="berria-medellin", marca="Berria", extra_marcas=[], miga="Berria", corto="Bicicletas de montaña.",
+       title="Bicicletas Berria en Medellín · MTB Taurus | Veloce",
+       desc="Bicicletas Berria en Medellín: MTB Taurus S100 rin 29 con SRAM Eagle de 12 velocidades y RockShox. Tienda en El Poblado y envíos a toda Colombia.",
+       h1="Berria<br>en Medellín.", og="img/productos/berria-taurus-azul-1.jpg",
+       intro="Bicicletas de montaña de la marca española Berria, con buenos componentes a un precio justo, en nuestra tienda de El Poblado.",
+       cta="Preguntar por Berria", cta_msg="Hola Veloce, me interesan las bicicletas Berria. ¿Qué tienen disponible?",
+       titulo_prod="Bicicletas Berria.", titulo_det="Cada bicicleta Berria en detalle", sin_prod="",
+       cuerpo="""      <h2>Berria Taurus S100: MTB rin 29 de 12 velocidades</h2>
+      <p>Marco de aluminio 6061 hidroformado con cableado interno, suspensión RockShox Recon RL de 100 mm con bloqueo en el manubrio, transmisión SRAM Eagle de 12 velocidades con casete 11-50 y frenos hidráulicos Shimano. Rueda sobre rines Mavic listos para tubeless con llantas Maxxis Rekon. Para entrenar, para empezar a competir en XCO y para las rutas largas.</p>
+      <h3>¿Qué talla necesito?</h3>
+      <p>Según la tabla de Berria: XS de 150 a 160 cm, S de 160 a 170 cm, M de 170 a 180 cm y L de 180 a 190 cm de estatura. Si tienes dudas, escríbenos y te ayudamos a elegir.</p>
+      <h3>La dejamos lista</h3>
+      <p>En nuestro <a href="/taller-de-bicicletas-medellin">taller</a> armamos y ajustamos la bicicleta antes de entregarla.</p>""",
+       porque='        <li><b>Te la entregamos armada:</b> la dejamos ajustada y lista para rodar.</li>',
+       faqs=[("¿Dónde comprar bicicletas Berria en Medellín?", "En Veloce, en el Mall Campestre Drive Inn, El Poblado. También puedes pedirla por WhatsApp al +57 305 245 1204."),
+             ("¿Cuánto cuesta la Berria Taurus S100?", "$3.990.000, armada y ajustada. Puedes pagar a cuotas con tu tarjeta de crédito."),
+             ("¿Qué tallas tiene la Berria Taurus?", "XS, S, M y L, para ciclistas de 150 a 190 cm. Escríbenos con tu estatura para confirmar disponibilidad."),
+             ("¿Envían la Berria Taurus a otras ciudades?", "Sí. Hacemos envíos a toda Colombia, gratis en compras desde $399.000.")]),
   dict(slug="gw-medellin", marca="GW", extra_marcas=[], miga="GW", corto="Bicicletas MTB e infantiles.",
        title="Bicicletas GW en Medellín · MTB e infantiles | Veloce",
        desc="Bicicletas GW en Medellín: MTB Monkey 29, Falcon 29, Falcon 24 y Falcon 20, e infantiles Joy 16, Joy 20 y Pushbike. Tienda en El Poblado.",
