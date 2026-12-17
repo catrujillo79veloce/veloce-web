@@ -135,7 +135,7 @@
     document.getElementById('m-wa').href='https://wa.me/'+P.wa+'?text='+encodeURIComponent(txt); }
   document.querySelectorAll('.pp .sw').forEach(function(b){b.onclick=function(){ vk=+b.dataset.k; var f=P.variantes[vk].fotos;
     document.querySelectorAll('.pp .sw').forEach(function(x){x.classList.toggle('on',x===b)});
-    document.getElementById('pp-color').textContent=P.variantes[vk].color; main.src=f[0]; if(P.variantes[vk].precio){var pe=document.querySelector('.pp .prod-price'); if(pe) pe.textContent=P.variantes[vk].precio;}
+    document.getElementById('pp-color').textContent=P.variantes[vk].color+(P.variantes[vk].agotado?' · agotado':''); main.src=f[0]; if(P.variantes[vk].precio){var pe=document.querySelector('.pp .prod-price'); if(pe) pe.textContent=P.variantes[vk].precio;}
     box.innerHTML=f.map(function(x,j){return '<img src="'+x+'" data-f="'+x+'" class="'+(j?'':'on')+'" alt="'+P.nombre+' color '+P.variantes[vk].color.toLowerCase()+', foto '+(j+1)+'">'}).join(''); thumbs(); updWA(); }});
   document.querySelectorAll('.pp .t-btn').forEach(function(b){b.onclick=function(){ talla=b.dataset.t; document.querySelectorAll('.pp .t-btn').forEach(function(x){x.classList.toggle('on',x===b)}); updWA(); }});
   thumbs();

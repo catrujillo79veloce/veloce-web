@@ -103,9 +103,9 @@ def pagina(p):
                      for k, f in enumerate(p["variantes"][0]["fotos"] if p.get("variantes") else fotos))
     colores = ""
     if p.get("variantes"):
-        sw = "".join(f'<button class="sw sw-lg {"" if k else "on"}" title="{v["color"]}" aria-label="{v["color"]}" style="background:{v["hex"]}" data-k="{k}"></button>'
+        sw = "".join(f'<button class="sw sw-lg {"" if k else "on"}{" sw-out" if v.get("agotado") else ""}" title="{v["color"]}{" (agotado)" if v.get("agotado") else ""}" aria-label="{v["color"]}" style="background:{v["hex"]}" data-k="{k}"></button>'
                      for k, v in enumerate(p["variantes"]))
-        colores = f'<div class="m-opt"><h4>Color: <span id="pp-color">{p["variantes"][0]["color"]}</span></h4><div class="sw-row">{sw}</div></div>'
+        colores = f'<div class="m-opt"><h4>Color: <span id="pp-color">{p["variantes"][0]["color"]}{" · agotado" if p["variantes"][0].get("agotado") else ""}</span></h4><div class="sw-row">{sw}</div></div>'
     tallas = ""
     if p.get("tallas"):
         tb = "".join(f'<button class="t-btn" data-t="{t}">{t}</button>' for t in p["tallas"])
@@ -143,7 +143,7 @@ def pagina(p):
   </div>
 </section>"""
 
-    datos_js = json.dumps({"nombre": nombre, "variantes": [{"color": v["color"], "precio": v.get("precio", ""), "fotos": ["/" + f for f in v["fotos"]]} for v in p.get("variantes") or []],
+    datos_js = json.dumps({"nombre": nombre, "variantes": [{"color": v["color"], "agotado": bool(v.get("agotado")), "precio": v.get("precio", ""), "fotos": ["/" + f for f in v["fotos"]]} for v in p.get("variantes") or []],
                            "wa": "573052451204"}, ensure_ascii=False)
 
     return f"""<!DOCTYPE html>
@@ -225,7 +225,7 @@ def pagina(p):
     document.getElementById('m-wa').href='https://wa.me/'+P.wa+'?text='+encodeURIComponent(txt); }}
   document.querySelectorAll('.pp .sw').forEach(function(b){{b.onclick=function(){{ vk=+b.dataset.k; var f=P.variantes[vk].fotos;
     document.querySelectorAll('.pp .sw').forEach(function(x){{x.classList.toggle('on',x===b)}});
-    document.getElementById('pp-color').textContent=P.variantes[vk].color; main.src=f[0]; if(P.variantes[vk].precio){{var pe=document.querySelector('.pp .prod-price'); if(pe) pe.textContent=P.variantes[vk].precio;}}
+    document.getElementById('pp-color').textContent=P.variantes[vk].color+(P.variantes[vk].agotado?' · agotado':''); main.src=f[0]; if(P.variantes[vk].precio){{var pe=document.querySelector('.pp .prod-price'); if(pe) pe.textContent=P.variantes[vk].precio;}}
     box.innerHTML=f.map(function(x,j){{return '<img src="'+x+'" data-f="'+x+'" class="'+(j?'':'on')+'" alt="'+P.nombre+' color '+P.variantes[vk].color.toLowerCase()+', foto '+(j+1)+'">'}}).join(''); thumbs(); updWA(); }}}});
   document.querySelectorAll('.pp .t-btn').forEach(function(b){{b.onclick=function(){{ talla=b.dataset.t; document.querySelectorAll('.pp .t-btn').forEach(function(x){{x.classList.toggle('on',x===b)}}); updWA(); }}}});
   thumbs();

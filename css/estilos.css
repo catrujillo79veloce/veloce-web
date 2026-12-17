@@ -641,3 +641,4 @@ a.prod-more{display:inline-block}
 
 .prod-agotado{position:absolute;left:12px;bottom:12px;background:#1d1d1b;color:#fff;font-size:12px;font-weight:700;letter-spacing:.06em;text-transform:uppercase;padding:6px 10px;border-radius:4px;z-index:2}
 .prod-agotado-txt{color:#b3261e;font-weight:600;font-size:14px;margin:4px 0 8px}
+.sw.sw-out{position:relative;opacity:.55}.sw.sw-out::after{content:"";position:absolute;left:50%;top:-2px;bottom:-2px;width:2px;background:#b3261e;transform:translateX(-50%) rotate(45deg)}
