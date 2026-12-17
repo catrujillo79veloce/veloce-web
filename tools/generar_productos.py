@@ -5,7 +5,7 @@ Vuelve a correrlo cada vez que agregues o cambies productos en index.html.
 import datetime, json, os, re, sys
 sys.path.insert(0, os.path.dirname(__file__))
 from generar_paginas import HEADER, FOOTER, WA_FLOAT, FONTS, SITE, wa
-from generar_marcas import productos, MARCAS, slug_prod, url_prod, valor, ld_producto
+from generar_marcas import productos, MARCAS, slug_prod, url_prod, valor, ld_producto, AGO
 
 # Las páginas de producto viven en /producto/, así que las rutas relativas del encabezado y el pie pasan a absolutas
 HEADER, FOOTER = (re.sub(r'(src|href)="img/', r'\1="/img/', h) for h in (HEADER, FOOTER))
@@ -182,9 +182,9 @@ def pagina(p):
       <div class="m-info">
         <div class="prod-brand">{p["marca"]} · {p["cat"]}</div>
         <h1 class="display">{nombre}</h1>
-        <div class="prod-price {'' if precio else 'consultar'}"{bf_attr(p)}>{precio_html}</div>
+        <div class="prod-price {'' if precio else 'consultar'}"{bf_attr(p)}>{precio_html}</div>{AGO if p.get("agotado") else ""}
         {colores}{tallas}{guia_html(p)}{FITBOX if p.get("fit") else ""}
-        <div class="m-ctas"><a class="btn btn-solid" id="m-wa" href="{wa(msg)}">{'Comprar por WhatsApp' if precio else 'Cotizar mi configuración'}</a>{test_btn}</div><p class="pago-nota">💳 Paga a cuotas con tu tarjeta de crédito · 🏬 Recógelo en la tienda o te lo enviamos</p>{test_txt}
+        <div class="m-ctas"><a class="btn btn-solid" id="m-wa" href="{wa(msg)}">{'Avísame cuando llegue' if p.get("agotado") else 'Comprar por WhatsApp' if precio else 'Cotizar mi configuración'}</a>{test_btn}</div><p class="pago-nota">💳 Paga a cuotas con tu tarjeta de crédito · 🏬 Recógelo en la tienda o te lo enviamos</p>{test_txt}
         <p class="pp-desc">{p.get("desc") or p.get("resumen", "")}</p>
       </div>
     </div>

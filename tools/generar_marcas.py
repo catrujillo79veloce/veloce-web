@@ -40,16 +40,19 @@ def tarjeta(p):
             if p.get("test") else "")
     bf = f' data-bf="{p["bf"]}" data-normal="{p.get("antes") or p.get("precio")}"{" data-bf-sigue" if p.get("bfSigue") else ""}' if p.get("bf") else ""
     return f"""<article class="prod">
-      <a class="prod-img" href="{url_prod(p)}" aria-label="Ver {nombre}"><img src="/{foto}" alt="{nombre} en Veloce Medellín" loading="lazy">{badges}</a>
+      <a class="prod-img" href="{url_prod(p)}" aria-label="Ver {nombre}"><img src="/{foto}" alt="{nombre} en Veloce Medellín" loading="lazy">{badges}{AGO_B if p.get("agotado") else ""}</a>
       <div class="prod-body">
         <div class="prod-brand">{p["marca"]}</div>
         <h3 class="prod-name"><a href="{url_prod(p)}">{p["nombre"]}</a></h3>
         {f'<p class="prod-res">{p["resumen"]}</p>' if p.get("resumen") else ""}{colores}{tallas}
-        <div class="prod-price {'' if precio else 'consultar'}"{bf}>{precio_html}</div>
+        <div class="prod-price {'' if precio else 'consultar'}"{bf}>{precio_html}</div>{AGO if p.get("agotado") else ""}
         <a class="prod-more" href="{url_prod(p)}">Ver detalles</a>
-        <a class="btn btn-solid" href="{wa(msg)}">{'Comprar por WhatsApp' if precio else 'Cotizar por WhatsApp'}</a>
+        <a class="btn btn-solid" href="{wa(msg)}">{'Avísame cuando llegue' if p.get("agotado") else 'Comprar por WhatsApp' if precio else 'Cotizar por WhatsApp'}</a>
         {test}
       </div></article>"""
+
+AGO = '<div class="prod-agotado-txt">Agotado por ahora · te avisamos cuando llegue</div>'
+AGO_B = '<span class="prod-agotado">Agotado</span>'
 
 def ld_producto(p, url):
     lo, hi = valor(p.get("precio")), valor(p.get("hasta"))
@@ -68,9 +71,9 @@ def ld_producto(p, url):
                 "transitTime": {"@type": "QuantitativeValue", "minValue": 2, "maxValue": 6, "unitCode": "DAY"}}}
     if desde and hi:
         offers = {"@type": "AggregateOffer", "lowPrice": lo, "highPrice": hi, "offerCount": len(p.get("variantes") or [1]),
-                  "priceCurrency": "COP", "availability": "https://schema.org/InStock"}
+                  "priceCurrency": "COP", "availability": "https://schema.org/OutOfStock" if p.get("agotado") else "https://schema.org/InStock"}
     else:
-        offers = {"@type": "Offer", "price": lo, "priceCurrency": "COP", "availability": "https://schema.org/InStock",
+        offers = {"@type": "Offer", "price": lo, "priceCurrency": "COP", "availability": "https://schema.org/OutOfStock" if p.get("agotado") else "https://schema.org/InStock",
                   "itemCondition": "https://schema.org/NewCondition", "url": url,
                   "seller": {"@type": "BicycleStore", "name": "Veloce"}}
     offers.update(extra)
