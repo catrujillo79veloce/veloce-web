@@ -650,6 +650,10 @@ a.prod-more{display:inline-block}
 .anio-franja.bf-mini .bf-txt em{display:block}
 .slide-anio .slide-media img{position:absolute;inset:0;width:100%;height:100%;margin-left:0;object-fit:cover;object-position:50% 78%}
 .slide-anio .slide-tag{color:#e9c869}
+/* Foto de día llevada a la noche, para que se vean los juegos artificiales (js/fuegos.js). */
+.slide-anio .slide-media img{filter:brightness(.74) contrast(1.1) saturate(.85)}
+.slide-anio .slide-media::after{content:"";position:absolute;inset:0;background:linear-gradient(180deg,rgba(5,8,30,.9) 0%,rgba(8,12,42,.78) 38%,rgba(7,10,32,.4) 56%,rgba(6,8,24,.16) 80%,rgba(0,0,0,.3) 100%)}
+.slide-anio .fuegos{position:absolute;inset:0;width:100%;height:100%;pointer-events:none}
 .aviso-anio{color:var(--rojo)!important;font-weight:700}
 @media (max-width:900px){.slide-anio .slide-media img{width:100%;height:100%;object-position:50% 74%}}
 @media (max-width:700px){.anio-franja .bf-txt strong{font-size:22px}.anio-franja .bf-in{flex-wrap:nowrap}.anio-franja .bf-txt{min-width:0}.anio-franja .bf-btn{flex:none;white-space:nowrap}.anio-franja.bf-mini .bf-txt em{font-size:12px;line-height:1.2}}
