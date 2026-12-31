@@ -642,3 +642,14 @@ a.prod-more{display:inline-block}
 .prod-agotado{position:absolute;left:12px;bottom:12px;background:#1d1d1b;color:#fff;font-size:12px;font-weight:700;letter-spacing:.06em;text-transform:uppercase;padding:6px 10px;border-radius:4px;z-index:2}
 .prod-agotado-txt{color:#b3261e;font-weight:600;font-size:14px;margin:4px 0 8px}
 .sw.sw-out{position:relative;opacity:.55}.sw.sw-out::after{content:"";position:absolute;left:50%;top:-2px;bottom:-2px;width:2px;background:#b3261e;transform:translateX(-50%) rotate(45deg)}
+
+/* Año Nuevo: franja y portada */
+.anio-franja{background:#101010}
+.anio-franja .bf-txt strong{color:#e9c869}
+.anio-franja .bf-txt em{display:none;font-style:normal;font-size:13px;color:#d9d6d0}
+.anio-franja.bf-mini .bf-txt em{display:block}
+.slide-anio .slide-media img{position:absolute;inset:0;width:100%;height:100%;margin-left:0;object-fit:cover;object-position:50% 78%}
+.slide-anio .slide-tag{color:#e9c869}
+.aviso-anio{color:var(--rojo)!important;font-weight:700}
+@media (max-width:900px){.slide-anio .slide-media img{width:100%;height:100%;object-position:50% 74%}}
+@media (max-width:700px){.anio-franja .bf-txt strong{font-size:22px}.anio-franja .bf-in{flex-wrap:nowrap}.anio-franja .bf-txt{min-width:0}.anio-franja .bf-btn{flex:none;white-space:nowrap}.anio-franja.bf-mini .bf-txt em{font-size:12px;line-height:1.2}}

@@ -116,3 +116,67 @@
   }
   if (document.readyState === "loading") document.addEventListener("DOMContentLoaded", montar); else montar();
 })();
+
+/* Año Nuevo Veloce: saludo y horarios. Cambia sola según la hora de Colombia:
+   antes de las 3:00 PM del 31 dice hasta qué hora abrimos; después, que la tienda está cerrada;
+   el lunes 4 de enero a las 6:00 AM desaparece.
+   Para probar: ?anio=antes, ?anio=cerrado, ?anio=fin */
+(function () {
+  var CIERRE = new Date("2026-12-31T15:00:00-05:00").getTime();
+  var FIN = new Date("2027-01-04T06:00:00-05:00").getTime();
+  var WA = "573052451204";
+  var prueba = /[?&]anio=(\w+)/.exec(location.search);
+  function estado() {
+    if (prueba) return prueba[1];
+    var t = Date.now();
+    return t >= FIN ? "fin" : t >= CIERRE ? "cerrado" : "antes";
+  }
+  // La portada lo consulta para dejar o quitar su aviso.
+  window.VELOCE_ANIO = estado();
+  if (window.VELOCE_ANIO === "fin") return;
+  var TXT = {
+    antes: {
+      franja: "Hoy, 31 de diciembre, abrimos hasta las 3:00 PM · Cerrado del 1 al 3 de enero · Volvemos el lunes 4 de enero",
+      mini: "Hoy hasta las 3:00 PM · Volvemos el lunes 4",
+      portada: "Gracias por rodar con nosotros. Hoy, 31 de diciembre, abrimos hasta las 3:00 PM y volvemos el lunes 4 de enero.",
+      horario: "Hoy, 31 de diciembre, hasta las 3:00 PM · Cerrado del 1 al 3 de enero"
+    },
+    cerrado: {
+      franja: "La tienda está cerrada y volvemos el lunes 4 de enero · Escríbenos por WhatsApp y te respondemos",
+      mini: "Volvemos el lunes 4 de enero",
+      portada: "Gracias por rodar con nosotros. La tienda está cerrada y volvemos el lunes 4 de enero. Por WhatsApp te seguimos respondiendo.",
+      horario: "Cerrado hasta el lunes 4 de enero"
+    }
+  };
+  function textos() {
+    var e = estado(), t = TXT[e];
+    if (!t) { var f = document.getElementById("anio-franja"); if (f) f.remove(); return; }
+    var els = document.querySelectorAll("[data-anio]");
+    for (var i = 0; i < els.length; i++) els[i].textContent = t[els[i].getAttribute("data-anio")];
+  }
+  function montar() {
+    var header = document.querySelector("header");
+    if (header && !document.querySelector(".bf-franja")) {
+      var f = document.createElement("div");
+      f.id = "anio-franja";
+      f.className = "bf-franja anio-franja";
+      var msg = encodeURIComponent("Hola Veloce, feliz año. Quiero más información");
+      f.innerHTML =
+        '<div class="bf-in">' +
+        '<div class="bf-txt"><strong>🥂 ¡Feliz Año Nuevo!</strong><span data-anio="franja"></span><em data-anio="mini"></em></div>' +
+        '<a class="bf-btn" href="https://wa.me/' + WA + "?text=" + msg + '">Escríbenos</a>' +
+        "</div>";
+      header.insertAdjacentElement("afterend", f);
+      var fijar = function () { f.style.top = header.offsetHeight + "px"; };
+      var compacta = function () { var y = window.scrollY, ya = f.classList.contains("bf-mini"); var m = ya ? y > 80 : y > 300; if (m !== ya) f.classList.toggle("bf-mini", m); };
+      fijar(); compacta();
+      window.addEventListener("resize", fijar);
+      window.addEventListener("scroll", compacta, { passive: true });
+    }
+    textos();
+    // Si la página queda abierta, el aviso cambia solo a las 3:00 PM.
+    var espera = CIERRE - Date.now();
+    if (!prueba && espera > 0) setTimeout(textos, espera + 500);
+  }
+  if (document.readyState === "loading") document.addEventListener("DOMContentLoaded", montar); else montar();
+})();
